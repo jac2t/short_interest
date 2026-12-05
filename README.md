@@ -1,31 +1,31 @@
 # S&P 500 Short Interest Tracker
 
-*Last Updated: 2026-11-28 03:39:15 EST*
+*Last Updated: 2026-12-05 03:14:15 EST*
 
 ## Top 10 by % Float Shorted
 | Ticker   | Name                            | Short % of Float   | Dollar Value Shorted   | Current Price   |
 |:---------|:--------------------------------|:-------------------|:-----------------------|:----------------|
-| CHTR     | Charter Communications, Inc.    | 39.79%             | $2,433,222,014         | $153.87         |
-| ECHO     | EchoStar Corporation            | 21.93%             | $2,213,474,269         | $88.77          |
-| NCLH     | Norwegian Cruise Line Holdings  | 19.42%             | $1,335,934,825         | $16.97          |
-| LVS      | Las Vegas Sands Corp.           | 19.00%             | $832,172,541           | $41.15          |
-| AKAM     | Akamai Technologies, Inc.       | 18.00%             | $2,002,029,962         | $90.62          |
-| LYV      | Live Nation Entertainment, Inc. | 16.97%             | $4,954,068,060         | $182.39         |
-| IP       | International Paper Company     | 16.76%             | $1,664,521,879         | $34.29          |
-| MGM      | MGM Resorts International       | 16.59%             | $709,845,540           | $35.29          |
-| TROW     | T. Rowe Price Group, Inc.       | 15.82%             | $3,097,701,308         | $106.57         |
-| MOS      | Mosaic Company (The)            | 14.89%             | $750,462,421           | $21.04          |
+| CHTR     | Charter Communications, Inc.    | 39.79%             | $2,376,609,713         | $150.29         |
+| ECHO     | EchoStar Corporation            | 21.93%             | $2,258,855,852         | $90.59          |
+| NCLH     | Norwegian Cruise Line Holdings  | 19.42%             | $1,467,402,778         | $18.64          |
+| LVS      | Las Vegas Sands Corp.           | 19.00%             | $735,304,826           | $36.36          |
+| AKAM     | Akamai Technologies, Inc.       | 18.00%             | $2,404,114,991         | $108.82         |
+| LYV      | Live Nation Entertainment, Inc. | 16.97%             | $5,205,587,718         | $191.65         |
+| IP       | International Paper Company     | 16.76%             | $1,588,795,600         | $32.73          |
+| MGM      | MGM Resorts International       | 16.59%             | $659,156,654           | $32.77          |
+| TROW     | T. Rowe Price Group, Inc.       | 15.82%             | $3,034,043,939         | $104.38         |
+| MOS      | Mosaic Company (The)            | 14.89%             | $763,659,716           | $21.41          |
 
 ## Top 10 by Absolute Dollar Value Shorted
 | Ticker   | Name                         | Dollar Value Shorted   | Short % of Float   | Current Price   |
 |:---------|:-----------------------------|:-----------------------|:-------------------|:----------------|
-| AAPL     | Apple Inc.                   | $51,440,123,533        | 0.99%              | $358.54         |
-| NVDA     | NVIDIA Corporation           | $45,948,552,780        | 1.32%              | $150.49         |
-| META     | Meta Platforms, Inc.         | $37,668,248,355        | 2.71%              | $628.96         |
-| MSFT     | Microsoft Corporation        | $32,974,579,222        | 0.90%              | $492.85         |
-| AMZN     | Amazon.com, Inc.             | $25,717,240,304        | 1.03%              | $254.12         |
-| TSLA     | Tesla, Inc.                  | $25,459,428,800        | 1.96%              | $400.00         |
-| GOOGL    | Alphabet Inc.                | $21,625,331,240        | 1.34%              | $274.96         |
-| AMD      | Advanced Micro Devices, Inc. | $20,807,161,356        | 2.97%              | $424.54         |
-| AVGO     | Broadcom Inc.                | $18,059,568,139        | 1.23%              | $312.34         |
-| GOOG     | Alphabet Inc.                | $15,505,289,449        | 0.00%              | $272.44         |
+| AAPL     | Apple Inc.                   | $49,622,344,861        | 0.99%              | $345.87         |
+| NVDA     | NVIDIA Corporation           | $42,382,341,760        | 1.32%              | $138.81         |
+| META     | Meta Platforms, Inc.         | $37,473,007,815        | 2.71%              | $625.70         |
+| MSFT     | Microsoft Corporation        | $30,107,660,850        | 0.90%              | $450.00         |
+| TSLA     | Tesla, Inc.                  | $26,137,286,092        | 1.96%              | $410.65         |
+| AMZN     | Amazon.com, Inc.             | $25,757,720,770        | 1.03%              | $254.52         |
+| GOOGL    | Alphabet Inc.                | $22,445,640,393        | 1.34%              | $285.39         |
+| AMD      | Advanced Micro Devices, Inc. | $22,110,855,924        | 2.97%              | $451.14         |
+| AVGO     | Broadcom Inc.                | $18,339,418,014        | 1.23%              | $317.18         |
+| MU       | Micron Technology, Inc.      | $17,395,850,696        | 2.12%              | $727.08         |
