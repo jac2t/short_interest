@@ -1,0 +1,4026 @@
+[
+  {
+    "Ticker": "MMM",
+    "Name": "3M Company",
+    "Short % of Float": 0.0217,
+    "Shares Short": 11218473,
+    "Current Price": 186.55,
+    "Dollar Value Shorted": 2092806138.15
+  },
+  {
+    "Ticker": "ABBV",
+    "Name": "AbbVie Inc.",
+    "Short % of Float": 0.0109,
+    "Shares Short": 17284916,
+    "Current Price": 290.78,
+    "Dollar Value Shorted": 5026107874.48
+  },
+  {
+    "Ticker": "AFL",
+    "Name": "AFLAC Incorporated",
+    "Short % of Float": 0.0217,
+    "Shares Short": 8262205,
+    "Current Price": 117.03,
+    "Dollar Value Shorted": 966925851.15
+  },
+  {
+    "Ticker": "AOS",
+    "Name": "A.O. Smith Corporation",
+    "Short % of Float": 0.1178,
+    "Shares Short": 11030882,
+    "Current Price": 64.28,
+    "Dollar Value Shorted": 709065094.96
+  },
+  {
+    "Ticker": "A",
+    "Name": "Agilent Technologies, Inc.",
+    "Short % of Float": 0.0186,
+    "Shares Short": 4605029,
+    "Current Price": 176.13,
+    "Dollar Value Shorted": 811083757.77
+  },
+  {
+    "Ticker": "AMD",
+    "Name": "Advanced Micro Devices, Inc.",
+    "Short % of Float": 0.0273,
+    "Shares Short": 45076565,
+    "Current Price": 420.28,
+    "Dollar Value Shorted": 18944778738.199997
+  },
+  {
+    "Ticker": "ALB",
+    "Name": "Albemarle Corporation",
+    "Short % of Float": 0.0011,
+    "Shares Short": 108956,
+    "Current Price": 78.61,
+    "Dollar Value Shorted": 8565031.16
+  },
+  {
+    "Ticker": "ALGN",
+    "Name": "Align Technology, Inc.",
+    "Short % of Float": 0.073,
+    "Shares Short": 4495500,
+    "Current Price": 147.63,
+    "Dollar Value Shorted": 663670665.0
+  },
+  {
+    "Ticker": "ADBE",
+    "Name": "Adobe Inc.",
+    "Short % of Float": 0.0512,
+    "Shares Short": 17778801,
+    "Current Price": 207.89,
+    "Dollar Value Shorted": 3696034939.89
+  },
+  {
+    "Ticker": "ABT",
+    "Name": "Abbott Laboratories",
+    "Short % of Float": 0.0111,
+    "Shares Short": 17129959,
+    "Current Price": 104.1,
+    "Dollar Value Shorted": 1783228731.8999999
+  },
+  {
+    "Ticker": "ACN",
+    "Name": "Accenture plc",
+    "Short % of Float": 0.0381,
+    "Shares Short": 20063705,
+    "Current Price": 238.93,
+    "Dollar Value Shorted": 4793821035.650001
+  },
+  {
+    "Ticker": "LNT",
+    "Name": "Alliant Energy Corporation",
+    "Short % of Float": 0.1066,
+    "Shares Short": 24171655,
+    "Current Price": 69.66,
+    "Dollar Value Shorted": 1683797487.3
+  },
+  {
+    "Ticker": "GOOG",
+    "Name": "Alphabet Inc.",
+    "Short % of Float": 0.0,
+    "Shares Short": 61743108,
+    "Current Price": 264.8,
+    "Dollar Value Shorted": 16349574998.400002
+  },
+  {
+    "Ticker": "APD",
+    "Name": "Air Products and Chemicals, Inc",
+    "Short % of Float": 0.020499999,
+    "Shares Short": 4470571,
+    "Current Price": 294.32,
+    "Dollar Value Shorted": 1315778456.72
+  },
+  {
+    "Ticker": "ARE",
+    "Name": "Alexandria Real Estate Equities",
+    "Short % of Float": 0.0504,
+    "Shares Short": 6338277,
+    "Current Price": 37.63,
+    "Dollar Value Shorted": 238509363.51000002
+  },
+  {
+    "Ticker": "AKAM",
+    "Name": "Akamai Technologies, Inc.",
+    "Short % of Float": 0.2123,
+    "Shares Short": 26062176,
+    "Current Price": 109.33,
+    "Dollar Value Shorted": 2849377702.08
+  },
+  {
+    "Ticker": "GOOGL",
+    "Name": "Alphabet Inc.",
+    "Short % of Float": 0.0149,
+    "Shares Short": 87515524,
+    "Current Price": 268.85,
+    "Dollar Value Shorted": 23528548627.4
+  },
+  {
+    "Ticker": "ABNB",
+    "Name": "Airbnb, Inc.",
+    "Short % of Float": 0.0324,
+    "Shares Short": 13573792,
+    "Current Price": 189.61,
+    "Dollar Value Shorted": 2573726701.1200004
+  },
+  {
+    "Ticker": "ALL",
+    "Name": "Allstate Corporation (The)",
+    "Short % of Float": 0.0004,
+    "Shares Short": 87825,
+    "Current Price": 251.04,
+    "Dollar Value Shorted": 22047588.0
+  },
+  {
+    "Ticker": "ALLE",
+    "Name": "Allegion plc",
+    "Short % of Float": 0.027,
+    "Shares Short": 2266048,
+    "Current Price": 186.15,
+    "Dollar Value Shorted": 421824835.2
+  },
+  {
+    "Ticker": "AMZN",
+    "Name": "Amazon.com, Inc.",
+    "Short % of Float": 0.010299999,
+    "Shares Short": 101693563,
+    "Current Price": 252.39,
+    "Dollar Value Shorted": 25666438365.57
+  },
+  {
+    "Ticker": "MO",
+    "Name": "Altria Group, Inc.",
+    "Short % of Float": 0.0226,
+    "Shares Short": 37579710,
+    "Current Price": 75.41,
+    "Dollar Value Shorted": 2833885931.1
+  },
+  {
+    "Ticker": "AEP",
+    "Name": "American Electric Power Company",
+    "Short % of Float": 0.047,
+    "Shares Short": 25578637,
+    "Current Price": 121.17,
+    "Dollar Value Shorted": 3099363445.29
+  },
+  {
+    "Ticker": "AMCR",
+    "Name": "Amcor plc",
+    "Short % of Float": 0.052199997,
+    "Shares Short": 24075298,
+    "Current Price": 42.69,
+    "Dollar Value Shorted": 1027774471.62
+  },
+  {
+    "Ticker": "AEE",
+    "Name": "Ameren Corporation",
+    "Short % of Float": 0.0563,
+    "Shares Short": 13738051,
+    "Current Price": 105.22,
+    "Dollar Value Shorted": 1445517726.22
+  },
+  {
+    "Ticker": "AMT",
+    "Name": "American Tower Corporation (REI",
+    "Short % of Float": 0.0165,
+    "Shares Short": 6643878,
+    "Current Price": 189.2,
+    "Dollar Value Shorted": 1257021717.6
+  },
+  {
+    "Ticker": "AXP",
+    "Name": "American Express Company",
+    "Short % of Float": 0.0216,
+    "Shares Short": 11217225,
+    "Current Price": 300.52,
+    "Dollar Value Shorted": 3371000457.0
+  },
+  {
+    "Ticker": "APH",
+    "Name": "Amphenol Corporation",
+    "Short % of Float": 0.0124,
+    "Shares Short": 27010311,
+    "Current Price": 74.54,
+    "Dollar Value Shorted": 2013348581.94
+  },
+  {
+    "Ticker": "AWK",
+    "Name": "American Water Works Company, I",
+    "Short % of Float": 0.105900005,
+    "Shares Short": 16435430,
+    "Current Price": 157.89,
+    "Dollar Value Shorted": 2594990042.7
+  },
+  {
+    "Ticker": "AMP",
+    "Name": "Ameriprise Financial, Inc.",
+    "Short % of Float": 0.045100003,
+    "Shares Short": 2909593,
+    "Current Price": 466.84,
+    "Dollar Value Shorted": 1358314396.12
+  },
+  {
+    "Ticker": "AIG",
+    "Name": "American International Group, I",
+    "Short % of Float": 0.026800001,
+    "Shares Short": 11971280,
+    "Current Price": 74.5,
+    "Dollar Value Shorted": 891860360.0
+  },
+  {
+    "Ticker": "ADI",
+    "Name": "Analog Devices, Inc.",
+    "Short % of Float": 0.0255,
+    "Shares Short": 11020420,
+    "Current Price": 338.61,
+    "Dollar Value Shorted": 3731624416.2000003
+  },
+  {
+    "Ticker": "AME",
+    "Name": "AMETEK, Inc.",
+    "Short % of Float": 0.0182,
+    "Shares Short": 3689152,
+    "Current Price": 228.97,
+    "Dollar Value Shorted": 844705133.4399999
+  },
+  {
+    "Ticker": "APA",
+    "Name": "APA Corporation",
+    "Short % of Float": 0.0912,
+    "Shares Short": 22915937,
+    "Current Price": 39.98,
+    "Dollar Value Shorted": 916179161.2599999
+  },
+  {
+    "Ticker": "AON",
+    "Name": "Aon plc",
+    "Short % of Float": 0.0187,
+    "Shares Short": 3921359,
+    "Current Price": 321.61,
+    "Dollar Value Shorted": 1261148267.99
+  },
+  {
+    "Ticker": "APO",
+    "Name": "Apollo Global Management, Inc. ",
+    "Short % of Float": 0.0427,
+    "Shares Short": 23165075,
+    "Current Price": 110.85,
+    "Dollar Value Shorted": 2567848563.75
+  },
+  {
+    "Ticker": "AAPL",
+    "Name": "Apple Inc.",
+    "Short % of Float": 0.0114,
+    "Shares Short": 164838306,
+    "Current Price": 338.65,
+    "Dollar Value Shorted": 55822492326.899994
+  },
+  {
+    "Ticker": "AMAT",
+    "Name": "Applied Materials, Inc.",
+    "Short % of Float": 0.0277,
+    "Shares Short": 21932224,
+    "Current Price": 309.87,
+    "Dollar Value Shorted": 6796138250.88
+  },
+  {
+    "Ticker": "APP",
+    "Name": "Applovin Corporation",
+    "Short % of Float": 0.0427,
+    "Shares Short": 12421996,
+    "Current Price": 448.53,
+    "Dollar Value Shorted": 5571637865.88
+  },
+  {
+    "Ticker": "AMGN",
+    "Name": "Amgen Inc.",
+    "Short % of Float": 0.0275,
+    "Shares Short": 14856353,
+    "Current Price": 472.32,
+    "Dollar Value Shorted": 7016952648.96
+  },
+  {
+    "Ticker": "ACGL",
+    "Name": "Arch Capital Group Ltd.",
+    "Short % of Float": 0.0315,
+    "Shares Short": 8647283,
+    "Current Price": 100.17,
+    "Dollar Value Shorted": 866198338.11
+  },
+  {
+    "Ticker": "APTV",
+    "Name": "Aptiv PLC",
+    "Short % of Float": 0.0783,
+    "Shares Short": 11454132,
+    "Current Price": 36.34,
+    "Dollar Value Shorted": 416243156.88000005
+  },
+  {
+    "Ticker": "ARES",
+    "Name": "Ares Management Corporation",
+    "Short % of Float": 0.1313,
+    "Shares Short": 14107299,
+    "Current Price": 129.74,
+    "Dollar Value Shorted": 1830280972.2600002
+  },
+  {
+    "Ticker": "ADM",
+    "Name": "Archer-Daniels-Midland Company",
+    "Short % of Float": 0.044899996,
+    "Shares Short": 16256762,
+    "Current Price": 61.86,
+    "Dollar Value Shorted": 1005643297.3199999
+  },
+  {
+    "Ticker": "ANET",
+    "Name": "Arista Networks, Inc.",
+    "Short % of Float": 0.0134000005,
+    "Shares Short": 13989666,
+    "Current Price": 189.56,
+    "Dollar Value Shorted": 2651881086.96
+  },
+  {
+    "Ticker": "AIZ",
+    "Name": "Assurant, Inc.",
+    "Short % of Float": 0.0361,
+    "Shares Short": 1331042,
+    "Current Price": 300.1,
+    "Dollar Value Shorted": 399445704.20000005
+  },
+  {
+    "Ticker": "AJG",
+    "Name": "Arthur J. Gallagher & Co.",
+    "Short % of Float": 0.032899998,
+    "Shares Short": 8324415,
+    "Current Price": 276.24,
+    "Dollar Value Shorted": 2299536399.6
+  },
+  {
+    "Ticker": "T",
+    "Name": "AT&T Inc.",
+    "Short % of Float": 0.0224,
+    "Shares Short": 150544464,
+    "Current Price": 22.53,
+    "Dollar Value Shorted": 3391766773.92
+  },
+  {
+    "Ticker": "AZO",
+    "Name": "AutoZone, Inc.",
+    "Short % of Float": 0.03,
+    "Shares Short": 477893,
+    "Current Price": 3165.59,
+    "Dollar Value Shorted": 1512813301.8700001
+  },
+  {
+    "Ticker": "AVY",
+    "Name": "Avery Dennison Corporation",
+    "Short % of Float": 0.027999999,
+    "Shares Short": 1806020,
+    "Current Price": 181.7,
+    "Dollar Value Shorted": 328153834.0
+  },
+  {
+    "Ticker": "ADP",
+    "Name": "Automatic Data Processing, Inc.",
+    "Short % of Float": 0.028399998,
+    "Shares Short": 11208653,
+    "Current Price": 311.3,
+    "Dollar Value Shorted": 3489253678.9
+  },
+  {
+    "Ticker": "AXON",
+    "Name": "Axon Enterprise, Inc.",
+    "Short % of Float": 0.0801,
+    "Shares Short": 5507604,
+    "Current Price": 394.08,
+    "Dollar Value Shorted": 2170436584.3199997
+  },
+  {
+    "Ticker": "ADSK",
+    "Name": "Autodesk, Inc.",
+    "Short % of Float": 0.0482,
+    "Shares Short": 8970806,
+    "Current Price": 229.44,
+    "Dollar Value Shorted": 2058261728.6399999
+  },
+  {
+    "Ticker": "BKR",
+    "Name": "Baker Hughes Company",
+    "Short % of Float": 0.0328,
+    "Shares Short": 28573037,
+    "Current Price": 46.39,
+    "Dollar Value Shorted": 1325503186.43
+  },
+  {
+    "Ticker": "BAX",
+    "Name": "Baxter International Inc.",
+    "Short % of Float": 0.078,
+    "Shares Short": 25587400,
+    "Current Price": 25.59,
+    "Dollar Value Shorted": 654781566.0
+  },
+  {
+    "Ticker": "BDX",
+    "Name": "Becton, Dickinson and Company",
+    "Short % of Float": 0.030299999,
+    "Shares Short": 7208304,
+    "Current Price": 209.73,
+    "Dollar Value Shorted": 1511797597.9199998
+  },
+  {
+    "Ticker": "BALL",
+    "Name": "Ball Corporation",
+    "Short % of Float": 0.0429,
+    "Shares Short": 9567793,
+    "Current Price": 64.75,
+    "Dollar Value Shorted": 619514596.75
+  },
+  {
+    "Ticker": "BRK-B",
+    "Name": "Berkshire Hathaway Inc. New",
+    "Short % of Float": 0.0099,
+    "Shares Short": 12370081,
+    "Current Price": 560.72,
+    "Dollar Value Shorted": 6936151818.320001
+  },
+  {
+    "Ticker": "ATO",
+    "Name": "Atmos Energy Corporation",
+    "Short % of Float": 0.0271,
+    "Shares Short": 4075603,
+    "Current Price": 164.54,
+    "Dollar Value Shorted": 670599717.62
+  },
+  {
+    "Ticker": "BAC",
+    "Name": "Bank of America Corporation",
+    "Short % of Float": 0.0,
+    "Shares Short": 1044,
+    "Current Price": 45.33,
+    "Dollar Value Shorted": 47324.52
+  },
+  {
+    "Ticker": "BBY",
+    "Name": "Best Buy Co., Inc.",
+    "Short % of Float": 0.0954,
+    "Shares Short": 17628445,
+    "Current Price": 97.54,
+    "Dollar Value Shorted": 1719478525.3000002
+  },
+  {
+    "Ticker": "BIIB",
+    "Name": "Biogen Inc.",
+    "Short % of Float": 0.0388,
+    "Shares Short": 5148021,
+    "Current Price": 301.84,
+    "Dollar Value Shorted": 1553878658.6399999
+  },
+  {
+    "Ticker": "BX",
+    "Name": "Blackstone Inc.",
+    "Short % of Float": 0.0294,
+    "Shares Short": 21978976,
+    "Current Price": 113.25,
+    "Dollar Value Shorted": 2489119032.0
+  },
+  {
+    "Ticker": "BLK",
+    "Name": "BlackRock, Inc.",
+    "Short % of Float": 0.0153,
+    "Shares Short": 2313223,
+    "Current Price": 1087.12,
+    "Dollar Value Shorted": 2514750987.7599998
+  },
+  {
+    "Ticker": "XYZ",
+    "Name": "Block, Inc.",
+    "Short % of Float": 0.0306,
+    "Shares Short": 14392294,
+    "Current Price": 74.63,
+    "Dollar Value Shorted": 1074096901.22
+  },
+  {
+    "Ticker": "BNY",
+    "Name": "The Bank of New York Mellon Cor",
+    "Short % of Float": 0.0002,
+    "Shares Short": 113637,
+    "Current Price": 138.22,
+    "Dollar Value Shorted": 15706906.14
+  },
+  {
+    "Ticker": "BE",
+    "Name": "Bloom Energy Corporation",
+    "Short % of Float": 0.0954,
+    "Shares Short": 24776484,
+    "Current Price": 175.94,
+    "Dollar Value Shorted": 4359174594.96
+  },
+  {
+    "Ticker": "BSX",
+    "Name": "Boston Scientific Corporation",
+    "Short % of Float": 0.0215,
+    "Shares Short": 31172737,
+    "Current Price": 43.96,
+    "Dollar Value Shorted": 1370353518.52
+  },
+  {
+    "Ticker": "BKNG",
+    "Name": "Booking Holdings Inc. Common St",
+    "Short % of Float": 0.0215,
+    "Shares Short": 15926448,
+    "Current Price": 155.47,
+    "Dollar Value Shorted": 2476084870.56
+  },
+  {
+    "Ticker": "BA",
+    "Name": "Boeing Company (The)",
+    "Short % of Float": 0.00029999999,
+    "Shares Short": 218769,
+    "Current Price": 159.87,
+    "Dollar Value Shorted": 34974600.03
+  },
+  {
+    "Ticker": "BMY",
+    "Name": "Bristol-Myers Squibb Company",
+    "Short % of Float": 0.0232,
+    "Shares Short": 47363768,
+    "Current Price": 59.9,
+    "Dollar Value Shorted": 2837089703.2
+  },
+  {
+    "Ticker": "BRO",
+    "Name": "Brown & Brown, Inc.",
+    "Short % of Float": 0.0679,
+    "Shares Short": 16953794,
+    "Current Price": 73.1,
+    "Dollar Value Shorted": 1239322341.3999999
+  },
+  {
+    "Ticker": "BR",
+    "Name": "Broadridge Financial Solutions,",
+    "Short % of Float": 0.030199999,
+    "Shares Short": 3407192,
+    "Current Price": 196.97,
+    "Dollar Value Shorted": 671114608.24
+  },
+  {
+    "Ticker": "BG",
+    "Name": "Bunge Limited",
+    "Short % of Float": 0.069,
+    "Shares Short": 9109556,
+    "Current Price": 87.86,
+    "Dollar Value Shorted": 800365590.16
+  },
+  {
+    "Ticker": "BF-B",
+    "Name": "Brown Forman Inc",
+    "Short % of Float": 0.11,
+    "Shares Short": 31059339,
+    "Current Price": 28.84,
+    "Dollar Value Shorted": 895751336.76
+  },
+  {
+    "Ticker": "CHRW",
+    "Name": "C.H. Robinson Worldwide, Inc.",
+    "Short % of Float": 0.0652,
+    "Shares Short": 6619929,
+    "Current Price": 142.94,
+    "Dollar Value Shorted": 946252651.26
+  },
+  {
+    "Ticker": "BXP",
+    "Name": "BXP, Inc.",
+    "Short % of Float": 0.1001,
+    "Shares Short": 12022503,
+    "Current Price": 63.02,
+    "Dollar Value Shorted": 757658139.0600001
+  },
+  {
+    "Ticker": "CDNS",
+    "Name": "Cadence Design Systems, Inc.",
+    "Short % of Float": 0.026700001,
+    "Shares Short": 7287533,
+    "Current Price": 300.29,
+    "Dollar Value Shorted": 2188373284.57
+  },
+  {
+    "Ticker": "AVGO",
+    "Name": "Broadcom Inc.",
+    "Short % of Float": 0.0128999995,
+    "Shares Short": 60409816,
+    "Current Price": 350.8,
+    "Dollar Value Shorted": 21191763452.8
+  },
+  {
+    "Ticker": "CPT",
+    "Name": "Camden Property Trust",
+    "Short % of Float": 0.0675,
+    "Shares Short": 5471939,
+    "Current Price": 96.65,
+    "Dollar Value Shorted": 528862904.35
+  },
+  {
+    "Ticker": "CAH",
+    "Name": "Cardinal Health, Inc.",
+    "Short % of Float": 0.0256,
+    "Shares Short": 5915907,
+    "Current Price": 267.29,
+    "Dollar Value Shorted": 1581262782.0300002
+  },
+  {
+    "Ticker": "COF",
+    "Name": "Capital One Financial Corporati",
+    "Short % of Float": 0.0165,
+    "Shares Short": 8786384,
+    "Current Price": 169.67,
+    "Dollar Value Shorted": 1490785773.28
+  },
+  {
+    "Ticker": "CCL",
+    "Name": "Carnival Corporation Ltd.",
+    "Short % of Float": 0.03,
+    "Shares Short": 37442695,
+    "Current Price": 29.46,
+    "Dollar Value Shorted": 1103061794.7
+  },
+  {
+    "Ticker": "CARR",
+    "Name": "Carrier Global Corporation",
+    "Short % of Float": 0.0323,
+    "Shares Short": 21707970,
+    "Current Price": 50.17,
+    "Dollar Value Shorted": 1089088854.9
+  },
+  {
+    "Ticker": "CASY",
+    "Name": "Caseys General Stores, Inc.",
+    "Short % of Float": 0.0683,
+    "Shares Short": 2249773,
+    "Current Price": 739.94,
+    "Dollar Value Shorted": 1664697033.6200001
+  },
+  {
+    "Ticker": "CAT",
+    "Name": "Caterpillar, Inc.",
+    "Short % of Float": 0.0252,
+    "Shares Short": 10332744,
+    "Current Price": 530.0,
+    "Dollar Value Shorted": 5476354320.0
+  },
+  {
+    "Ticker": "CVNA",
+    "Name": "Carvana Co.",
+    "Short % of Float": 0.1338,
+    "Shares Short": 71970085,
+    "Current Price": 77.97,
+    "Dollar Value Shorted": 5611507527.45
+  },
+  {
+    "Ticker": "CBRE",
+    "Name": "CBRE Group Inc",
+    "Short % of Float": 0.020299999,
+    "Shares Short": 5823366,
+    "Current Price": 135.02,
+    "Dollar Value Shorted": 786270877.32
+  },
+  {
+    "Ticker": "CBOE",
+    "Name": "Cboe Global Markets, Inc.",
+    "Short % of Float": 0.0298,
+    "Shares Short": 2549419,
+    "Current Price": 374.47,
+    "Dollar Value Shorted": 954680932.9300001
+  },
+  {
+    "Ticker": "CDW",
+    "Name": "CDW Corporation",
+    "Short % of Float": 0.077199996,
+    "Shares Short": 8315733,
+    "Current Price": 167.82,
+    "Dollar Value Shorted": 1395546312.06
+  },
+  {
+    "Ticker": "COR",
+    "Name": "Cencora, Inc.",
+    "Short % of Float": 0.0226,
+    "Shares Short": 3785779,
+    "Current Price": 361.72,
+    "Dollar Value Shorted": 1369391979.88
+  },
+  {
+    "Ticker": "CNC",
+    "Name": "Centene Corporation",
+    "Short % of Float": 0.028099999,
+    "Shares Short": 12157476,
+    "Current Price": 60.89,
+    "Dollar Value Shorted": 740268713.64
+  },
+  {
+    "Ticker": "CRL",
+    "Name": "Charles River Laboratories Inte",
+    "Short % of Float": 0.073,
+    "Shares Short": 3028035,
+    "Current Price": 326.71,
+    "Dollar Value Shorted": 989289314.8499999
+  },
+  {
+    "Ticker": "CNP",
+    "Name": "CenterPoint Energy, Inc (Holdin",
+    "Short % of Float": 0.089099996,
+    "Shares Short": 46222883,
+    "Current Price": 39.54,
+    "Dollar Value Shorted": 1827652793.82
+  },
+  {
+    "Ticker": "CF",
+    "Name": "CF Industries Holdings, Inc.",
+    "Short % of Float": 0.0637,
+    "Shares Short": 7733758,
+    "Current Price": 107.03,
+    "Dollar Value Shorted": 827744118.74
+  },
+  {
+    "Ticker": "CHTR",
+    "Name": "Charter Communications, Inc.",
+    "Short % of Float": 0.4076,
+    "Shares Short": 16199858,
+    "Current Price": 175.76,
+    "Dollar Value Shorted": 2847287042.08
+  },
+  {
+    "Ticker": "CVX",
+    "Name": "Chevron Corporation",
+    "Short % of Float": 0.014099999,
+    "Shares Short": 27324086,
+    "Current Price": 198.47,
+    "Dollar Value Shorted": 5423011348.42
+  },
+  {
+    "Ticker": "SCHW",
+    "Name": "Charles Schwab Corporation (The",
+    "Short % of Float": 0.0,
+    "Shares Short": 9670,
+    "Current Price": 90.36,
+    "Dollar Value Shorted": 873781.2
+  },
+  {
+    "Ticker": "CMG",
+    "Name": "Chipotle Mexican Grill, Inc.",
+    "Short % of Float": 0.0296,
+    "Shares Short": 33082683,
+    "Current Price": 40.01,
+    "Dollar Value Shorted": 1323638146.83
+  },
+  {
+    "Ticker": "CB",
+    "Name": "Chubb Limited",
+    "Short % of Float": 0.0086,
+    "Shares Short": 3289287,
+    "Current Price": 356.23,
+    "Dollar Value Shorted": 1171742708.01
+  },
+  {
+    "Ticker": "CIEN",
+    "Name": "Ciena Corporation",
+    "Short % of Float": 0.0511,
+    "Shares Short": 4605056,
+    "Current Price": 243.01,
+    "Dollar Value Shorted": 1119074658.56
+  },
+  {
+    "Ticker": "CHD",
+    "Name": "Church & Dwight Company, Inc.",
+    "Short % of Float": 0.0508,
+    "Shares Short": 10420200,
+    "Current Price": 111.59,
+    "Dollar Value Shorted": 1162790118.0
+  },
+  {
+    "Ticker": "CI",
+    "Name": "The Cigna Group",
+    "Short % of Float": 0.0249,
+    "Shares Short": 5882255,
+    "Current Price": 258.95,
+    "Dollar Value Shorted": 1523209932.25
+  },
+  {
+    "Ticker": "CINF",
+    "Name": "Cincinnati Financial Corporatio",
+    "Short % of Float": 0.0298,
+    "Shares Short": 3918918,
+    "Current Price": 176.46,
+    "Dollar Value Shorted": 691532270.2800001
+  },
+  {
+    "Ticker": "CTAS",
+    "Name": "Cintas Corporation",
+    "Short % of Float": 0.0437,
+    "Shares Short": 12931295,
+    "Current Price": 223.09,
+    "Dollar Value Shorted": 2884842601.55
+  },
+  {
+    "Ticker": "C",
+    "Name": "Citigroup, Inc.",
+    "Short % of Float": 0.00029999999,
+    "Shares Short": 485906,
+    "Current Price": 107.68,
+    "Dollar Value Shorted": 52322358.080000006
+  },
+  {
+    "Ticker": "CSCO",
+    "Name": "Cisco Systems, Inc.",
+    "Short % of Float": 0.0184,
+    "Shares Short": 72395433,
+    "Current Price": 117.58,
+    "Dollar Value Shorted": 8512255012.14
+  },
+  {
+    "Ticker": "CFG",
+    "Name": "Citizens Financial Group, Inc.",
+    "Short % of Float": 0.0001,
+    "Shares Short": 23673,
+    "Current Price": 54.75,
+    "Dollar Value Shorted": 1296096.75
+  },
+  {
+    "Ticker": "CLX",
+    "Name": "Clorox Company (The)",
+    "Short % of Float": 0.082100004,
+    "Shares Short": 8632736,
+    "Current Price": 113.39,
+    "Dollar Value Shorted": 978865935.04
+  },
+  {
+    "Ticker": "CTSH",
+    "Name": "Cognizant Technology Solutions ",
+    "Short % of Float": 0.0615,
+    "Shares Short": 27465318,
+    "Current Price": 61.42,
+    "Dollar Value Shorted": 1686919831.56
+  },
+  {
+    "Ticker": "KO",
+    "Name": "Coca-Cola Company (The)",
+    "Short % of Float": 0.0138,
+    "Shares Short": 59045188,
+    "Current Price": 94.18,
+    "Dollar Value Shorted": 5560875805.84
+  },
+  {
+    "Ticker": "CMS",
+    "Name": "CMS Energy Corporation",
+    "Short % of Float": 0.00029999999,
+    "Shares Short": 97023,
+    "Current Price": 69.19,
+    "Dollar Value Shorted": 6713021.37
+  },
+  {
+    "Ticker": "CMCSA",
+    "Name": "Comcast Corporation",
+    "Short % of Float": 0.028199999,
+    "Shares Short": 88722461,
+    "Current Price": 26.38,
+    "Dollar Value Shorted": 2340498521.18
+  },
+  {
+    "Ticker": "CME",
+    "Name": "CME Group Inc.",
+    "Short % of Float": 0.0148,
+    "Shares Short": 4747994,
+    "Current Price": 314.63,
+    "Dollar Value Shorted": 1493861352.22
+  },
+  {
+    "Ticker": "CL",
+    "Name": "Colgate-Palmolive Company",
+    "Short % of Float": 0.03,
+    "Shares Short": 21345897,
+    "Current Price": 96.65,
+    "Dollar Value Shorted": 2063080945.0500002
+  },
+  {
+    "Ticker": "FIX",
+    "Name": "Comfort Systems USA, Inc.",
+    "Short % of Float": 0.045100003,
+    "Shares Short": 1364656,
+    "Current Price": 1098.47,
+    "Dollar Value Shorted": 1499033676.32
+  },
+  {
+    "Ticker": "COP",
+    "Name": "ConocoPhillips",
+    "Short % of Float": 0.0166,
+    "Shares Short": 19637336,
+    "Current Price": 128.37,
+    "Dollar Value Shorted": 2520844822.32
+  },
+  {
+    "Ticker": "COHR",
+    "Name": "Coherent Corp.",
+    "Short % of Float": 0.059699997,
+    "Shares Short": 11727807,
+    "Current Price": 255.83,
+    "Dollar Value Shorted": 3000324864.81
+  },
+  {
+    "Ticker": "COIN",
+    "Name": "Coinbase Global, Inc.",
+    "Short % of Float": 0.1267,
+    "Shares Short": 27980900,
+    "Current Price": 97.53,
+    "Dollar Value Shorted": 2728977177.0
+  },
+  {
+    "Ticker": "ED",
+    "Name": "Consolidated Edison, Inc.",
+    "Short % of Float": 0.0369,
+    "Shares Short": 10807881,
+    "Current Price": 116.56,
+    "Dollar Value Shorted": 1259766609.3600001
+  },
+  {
+    "Ticker": "STZ",
+    "Name": "Constellation Brands, Inc.",
+    "Short % of Float": 0.0621,
+    "Shares Short": 9207320,
+    "Current Price": 143.57,
+    "Dollar Value Shorted": 1321894932.3999999
+  },
+  {
+    "Ticker": "CEG",
+    "Name": "Constellation Energy Corporatio",
+    "Short % of Float": 0.0366,
+    "Shares Short": 11485943,
+    "Current Price": 225.93,
+    "Dollar Value Shorted": 2595019101.9900002
+  },
+  {
+    "Ticker": "CPRT",
+    "Name": "Copart, Inc.",
+    "Short % of Float": 0.0596,
+    "Shares Short": 42890952,
+    "Current Price": 32.02,
+    "Dollar Value Shorted": 1373368283.0400002
+  },
+  {
+    "Ticker": "COO",
+    "Name": "The Cooper Companies, Inc.",
+    "Short % of Float": 0.060500003,
+    "Shares Short": 9867977,
+    "Current Price": 60.74,
+    "Dollar Value Shorted": 599380922.98
+  },
+  {
+    "Ticker": "GLW",
+    "Name": "Corning Incorporated",
+    "Short % of Float": 0.0255,
+    "Shares Short": 19440554,
+    "Current Price": 101.88,
+    "Dollar Value Shorted": 1980603641.52
+  },
+  {
+    "Ticker": "COST",
+    "Name": "Costco Wholesale Corporation",
+    "Short % of Float": 0.02,
+    "Shares Short": 8845976,
+    "Current Price": 1048.88,
+    "Dollar Value Shorted": 9278367306.880001
+  },
+  {
+    "Ticker": "CRH",
+    "Name": "CRH PLC",
+    "Short % of Float": 0.0229,
+    "Shares Short": 13420240,
+    "Current Price": 90.43,
+    "Dollar Value Shorted": 1213592303.2
+  },
+  {
+    "Ticker": "CCI",
+    "Name": "Crown Castle Inc.",
+    "Short % of Float": 0.028099999,
+    "Shares Short": 10018026,
+    "Current Price": 85.61,
+    "Dollar Value Shorted": 857643205.86
+  },
+  {
+    "Ticker": "CSGP",
+    "Name": "CoStar Group, Inc.",
+    "Short % of Float": 0.028900001,
+    "Shares Short": 11551065,
+    "Current Price": 32.58,
+    "Dollar Value Shorted": 376333697.7
+  },
+  {
+    "Ticker": "CRWD",
+    "Name": "CrowdStrike Holdings, Inc.",
+    "Short % of Float": 0.0293,
+    "Shares Short": 29702089,
+    "Current Price": 231.4,
+    "Dollar Value Shorted": 6873063394.6
+  },
+  {
+    "Ticker": "CPAY",
+    "Name": "Corpay, Inc.",
+    "Short % of Float": 0.059,
+    "Shares Short": 3624665,
+    "Current Price": 436.07,
+    "Dollar Value Shorted": 1580607666.55
+  },
+  {
+    "Ticker": "CVS",
+    "Name": "CVS Health Corporation",
+    "Short % of Float": 0.014199999,
+    "Shares Short": 18058561,
+    "Current Price": 80.16,
+    "Dollar Value Shorted": 1447574249.76
+  },
+  {
+    "Ticker": "CMI",
+    "Name": "Cummins Inc.",
+    "Short % of Float": 0.0336,
+    "Shares Short": 4000225,
+    "Current Price": 425.55,
+    "Dollar Value Shorted": 1702295748.75
+  },
+  {
+    "Ticker": "DHR",
+    "Name": "Danaher Corporation",
+    "Short % of Float": 0.0124,
+    "Shares Short": 7761490,
+    "Current Price": 222.37,
+    "Dollar Value Shorted": 1725922531.3
+  },
+  {
+    "Ticker": "DRI",
+    "Name": "Darden Restaurants, Inc.",
+    "Short % of Float": 0.0917,
+    "Shares Short": 7717384,
+    "Current Price": 231.92,
+    "Dollar Value Shorted": 1789815697.28
+  },
+  {
+    "Ticker": "DDOG",
+    "Name": "Datadog, Inc.",
+    "Short % of Float": 0.0399,
+    "Shares Short": 11695809,
+    "Current Price": 165.35,
+    "Dollar Value Shorted": 1933902018.1499999
+  },
+  {
+    "Ticker": "DECK",
+    "Name": "Deckers Outdoor Corporation",
+    "Short % of Float": 0.0915,
+    "Shares Short": 10850234,
+    "Current Price": 75.66,
+    "Dollar Value Shorted": 820928704.4399999
+  },
+  {
+    "Ticker": "DVA",
+    "Name": "DaVita Inc.",
+    "Short % of Float": 0.1538,
+    "Shares Short": 4852314,
+    "Current Price": 160.51,
+    "Dollar Value Shorted": 778844920.14
+  },
+  {
+    "Ticker": "CSX",
+    "Name": "CSX Corporation",
+    "Short % of Float": 0.0211,
+    "Shares Short": 38786009,
+    "Current Price": 48.37,
+    "Dollar Value Shorted": 1876079255.33
+  },
+  {
+    "Ticker": "DELL",
+    "Name": "Dell Technologies Inc.",
+    "Short % of Float": 0.0422,
+    "Shares Short": 12245353,
+    "Current Price": 300.8,
+    "Dollar Value Shorted": 3683402182.4
+  },
+  {
+    "Ticker": "DAL",
+    "Name": "Delta Air Lines, Inc.",
+    "Short % of Float": 0.0248,
+    "Shares Short": 16245704,
+    "Current Price": 85.58,
+    "Dollar Value Shorted": 1390307348.32
+  },
+  {
+    "Ticker": "DVN",
+    "Name": "Devon Energy Corporation",
+    "Short % of Float": 0.0228,
+    "Shares Short": 24831171,
+    "Current Price": 40.91,
+    "Dollar Value Shorted": 1015843205.6099999
+  },
+  {
+    "Ticker": "DXCM",
+    "Name": "DexCom, Inc.",
+    "Short % of Float": 0.055,
+    "Shares Short": 17731397,
+    "Current Price": 77.64,
+    "Dollar Value Shorted": 1376665663.08
+  },
+  {
+    "Ticker": "FANG",
+    "Name": "Diamondback Energy, Inc.",
+    "Short % of Float": 0.048499998,
+    "Shares Short": 9377195,
+    "Current Price": 170.04,
+    "Dollar Value Shorted": 1594498237.8
+  },
+  {
+    "Ticker": "DE",
+    "Name": "Deere & Company",
+    "Short % of Float": 0.020299999,
+    "Shares Short": 5473275,
+    "Current Price": 629.22,
+    "Dollar Value Shorted": 3443894095.5
+  },
+  {
+    "Ticker": "DLR",
+    "Name": "Digital Realty Trust, Inc.",
+    "Short % of Float": 0.0,
+    "Shares Short": 4546,
+    "Current Price": 162.65,
+    "Dollar Value Shorted": 739406.9
+  },
+  {
+    "Ticker": "DG",
+    "Name": "Dollar General Corporation",
+    "Short % of Float": 0.027999999,
+    "Shares Short": 5402588,
+    "Current Price": 138.26,
+    "Dollar Value Shorted": 746961816.88
+  },
+  {
+    "Ticker": "D",
+    "Name": "Dominion Energy, Inc.",
+    "Short % of Float": 0.027,
+    "Shares Short": 23751158,
+    "Current Price": 63.72,
+    "Dollar Value Shorted": 1513423787.76
+  },
+  {
+    "Ticker": "DPZ",
+    "Name": "Domino's Pizza Inc",
+    "Short % of Float": 0.070700005,
+    "Shares Short": 2042010,
+    "Current Price": 368.7,
+    "Dollar Value Shorted": 752889087.0
+  },
+  {
+    "Ticker": "DASH",
+    "Name": "DoorDash, Inc.",
+    "Short % of Float": 0.0364,
+    "Shares Short": 14895155,
+    "Current Price": 172.37,
+    "Dollar Value Shorted": 2567477867.35
+  },
+  {
+    "Ticker": "DOW",
+    "Name": "Dow Inc.",
+    "Short % of Float": 0.048800003,
+    "Shares Short": 31276657,
+    "Current Price": 25.61,
+    "Dollar Value Shorted": 800995185.77
+  },
+  {
+    "Ticker": "DHI",
+    "Name": "D.R. Horton, Inc.",
+    "Short % of Float": 0.0678,
+    "Shares Short": 13589618,
+    "Current Price": 143.67,
+    "Dollar Value Shorted": 1952420418.06
+  },
+  {
+    "Ticker": "DTE",
+    "Name": "DTE Energy Company",
+    "Short % of Float": 0.031,
+    "Shares Short": 5645434,
+    "Current Price": 132.18,
+    "Dollar Value Shorted": 746213466.12
+  },
+  {
+    "Ticker": "DUK",
+    "Name": "Duke Energy Corporation (Holdin",
+    "Short % of Float": 0.034,
+    "Shares Short": 23834682,
+    "Current Price": 126.85,
+    "Dollar Value Shorted": 3023429411.7
+  },
+  {
+    "Ticker": "DLTR",
+    "Name": "Dollar Tree, Inc.",
+    "Short % of Float": 0.066700004,
+    "Shares Short": 9891875,
+    "Current Price": 147.88,
+    "Dollar Value Shorted": 1462810475.0
+  },
+  {
+    "Ticker": "DD",
+    "Name": "DuPont de Nemours, Inc.",
+    "Short % of Float": 0.030199999,
+    "Shares Short": 3510340,
+    "Current Price": 154.78,
+    "Dollar Value Shorted": 543330425.2
+  },
+  {
+    "Ticker": "EBAY",
+    "Name": "eBay Inc.",
+    "Short % of Float": 0.0325,
+    "Shares Short": 14213188,
+    "Current Price": 105.62,
+    "Dollar Value Shorted": 1501196916.5600002
+  },
+  {
+    "Ticker": "DOV",
+    "Name": "Dover Corporation",
+    "Short % of Float": 0.0479,
+    "Shares Short": 5510591,
+    "Current Price": 195.6,
+    "Dollar Value Shorted": 1077871599.6
+  },
+  {
+    "Ticker": "ETN",
+    "Name": "Eaton Corporation, PLC",
+    "Short % of Float": 0.022,
+    "Shares Short": 8537753,
+    "Current Price": 320.37,
+    "Dollar Value Shorted": 2735239928.61
+  },
+  {
+    "Ticker": "ECHO",
+    "Name": "EchoStar Corporation",
+    "Short % of Float": 0.2178,
+    "Shares Short": 24760052,
+    "Current Price": 94.14,
+    "Dollar Value Shorted": 2330911295.28
+  },
+  {
+    "Ticker": "ELV",
+    "Name": "Elevance Health, Inc.",
+    "Short % of Float": 0.026199998,
+    "Shares Short": 5057574,
+    "Current Price": 369.68,
+    "Dollar Value Shorted": 1869683956.32
+  },
+  {
+    "Ticker": "EW",
+    "Name": "Edwards Lifesciences Corporatio",
+    "Short % of Float": 0.0188,
+    "Shares Short": 9512283,
+    "Current Price": 105.83,
+    "Dollar Value Shorted": 1006684909.89
+  },
+  {
+    "Ticker": "EIX",
+    "Name": "Edison International",
+    "Short % of Float": 0.0479,
+    "Shares Short": 14078205,
+    "Current Price": 60.62,
+    "Dollar Value Shorted": 853420787.0999999
+  },
+  {
+    "Ticker": "EME",
+    "Name": "EMCOR Group, Inc.",
+    "Short % of Float": 0.0218,
+    "Shares Short": 949383,
+    "Current Price": 639.48,
+    "Dollar Value Shorted": 607111440.84
+  },
+  {
+    "Ticker": "ETR",
+    "Name": "Entergy Corporation",
+    "Short % of Float": 0.0374,
+    "Shares Short": 15885280,
+    "Current Price": 100.44,
+    "Dollar Value Shorted": 1595517523.2
+  },
+  {
+    "Ticker": "EMR",
+    "Name": "Emerson Electric Company",
+    "Short % of Float": 0.0197,
+    "Shares Short": 10758662,
+    "Current Price": 154.38,
+    "Dollar Value Shorted": 1660922239.56
+  },
+  {
+    "Ticker": "ECL",
+    "Name": "Ecolab Inc.",
+    "Short % of Float": 0.0145000005,
+    "Shares Short": 3570363,
+    "Current Price": 303.04,
+    "Dollar Value Shorted": 1081962803.52
+  },
+  {
+    "Ticker": "EQT",
+    "Name": "EQT Corporation",
+    "Short % of Float": 0.0531,
+    "Shares Short": 29030823,
+    "Current Price": 49.23,
+    "Dollar Value Shorted": 1429187416.29
+  },
+  {
+    "Ticker": "EQIX",
+    "Name": "Equinix, Inc.",
+    "Short % of Float": 0.0228,
+    "Shares Short": 1972911,
+    "Current Price": 985.81,
+    "Dollar Value Shorted": 1944915392.9099998
+  },
+  {
+    "Ticker": "EFX",
+    "Name": "Equifax, Inc.",
+    "Short % of Float": 0.060100004,
+    "Shares Short": 6060549,
+    "Current Price": 175.83,
+    "Dollar Value Shorted": 1065626330.6700001
+  },
+  {
+    "Ticker": "EOG",
+    "Name": "EOG Resources, Inc.",
+    "Short % of Float": 0.0357,
+    "Shares Short": 16512393,
+    "Current Price": 140.0,
+    "Dollar Value Shorted": 2311735020.0
+  },
+  {
+    "Ticker": "ERIE",
+    "Name": "Erie Indemnity Company",
+    "Short % of Float": 0.0995,
+    "Shares Short": 2492275,
+    "Current Price": 267.88,
+    "Dollar Value Shorted": 667630627.0
+  },
+  {
+    "Ticker": "ESS",
+    "Name": "Essex Property Trust, Inc.",
+    "Short % of Float": 0.0623,
+    "Shares Short": 2524902,
+    "Current Price": 268.45,
+    "Dollar Value Shorted": 677809941.9
+  },
+  {
+    "Ticker": "EL",
+    "Name": "Estee Lauder Companies, Inc. (T",
+    "Short % of Float": 0.04,
+    "Shares Short": 9886783,
+    "Current Price": 109.16,
+    "Dollar Value Shorted": 1079241232.28
+  },
+  {
+    "Ticker": "EVRG",
+    "Name": "Evergy, Inc.",
+    "Short % of Float": 0.0847,
+    "Shares Short": 16877647,
+    "Current Price": 81.48,
+    "Dollar Value Shorted": 1375190677.5600002
+  },
+  {
+    "Ticker": "EG",
+    "Name": "Everest Group, Ltd.",
+    "Short % of Float": 0.040700004,
+    "Shares Short": 1277037,
+    "Current Price": 388.3,
+    "Dollar Value Shorted": 495873467.1
+  },
+  {
+    "Ticker": "EXC",
+    "Name": "Exelon Corporation",
+    "Short % of Float": 0.0431,
+    "Shares Short": 39214913,
+    "Current Price": 43.6,
+    "Dollar Value Shorted": 1709770206.8
+  },
+  {
+    "Ticker": "ES",
+    "Name": "Eversource Energy (D/B/A)",
+    "Short % of Float": 0.0348,
+    "Shares Short": 9962206,
+    "Current Price": 69.04,
+    "Dollar Value Shorted": 687790702.24
+  },
+  {
+    "Ticker": "EXE",
+    "Name": "Expand Energy Corporation",
+    "Short % of Float": 0.0583,
+    "Shares Short": 13442715,
+    "Current Price": 81.61,
+    "Dollar Value Shorted": 1097059971.15
+  },
+  {
+    "Ticker": "EXPE",
+    "Name": "Expedia Group, Inc.",
+    "Short % of Float": 0.108,
+    "Shares Short": 9901531,
+    "Current Price": 256.17,
+    "Dollar Value Shorted": 2536475196.27
+  },
+  {
+    "Ticker": "P",
+    "Name": "Everpure, Inc.",
+    "Short % of Float": 0.0373,
+    "Shares Short": 8897053,
+    "Current Price": 105.23,
+    "Dollar Value Shorted": 936236887.19
+  },
+  {
+    "Ticker": "EXPD",
+    "Name": "Expeditors International of Was",
+    "Short % of Float": 0.041300002,
+    "Shares Short": 4618018,
+    "Current Price": 201.22,
+    "Dollar Value Shorted": 929237581.96
+  },
+  {
+    "Ticker": "EXR",
+    "Name": "Extra Space Storage Inc",
+    "Short % of Float": 0.0249,
+    "Shares Short": 3787516,
+    "Current Price": 157.63,
+    "Dollar Value Shorted": 597026147.0799999
+  },
+  {
+    "Ticker": "FFIV",
+    "Name": "F5, Inc.",
+    "Short % of Float": 0.0328,
+    "Shares Short": 1410838,
+    "Current Price": 398.95,
+    "Dollar Value Shorted": 562853820.1
+  },
+  {
+    "Ticker": "FDS",
+    "Name": "FactSet Research Systems Inc.",
+    "Short % of Float": 0.14770001,
+    "Shares Short": 4523194,
+    "Current Price": 308.14,
+    "Dollar Value Shorted": 1393776999.1599998
+  },
+  {
+    "Ticker": "XOM",
+    "Name": "ExxonMobil Holdings Corporation",
+    "Short % of Float": 0.0119,
+    "Shares Short": 43334094,
+    "Current Price": 152.54,
+    "Dollar Value Shorted": 6610182698.759999
+  },
+  {
+    "Ticker": "FICO",
+    "Name": "Fair Isaac Corporation",
+    "Short % of Float": 0.1399,
+    "Shares Short": 2478117,
+    "Current Price": 611.59,
+    "Dollar Value Shorted": 1515591576.03
+  },
+  {
+    "Ticker": "FAST",
+    "Name": "Fastenal Company",
+    "Short % of Float": 0.0428,
+    "Shares Short": 43005587,
+    "Current Price": 52.41,
+    "Dollar Value Shorted": 2253922814.67
+  },
+  {
+    "Ticker": "FRT",
+    "Name": "Federal Realty Investment Trust",
+    "Short % of Float": 0.00029999999,
+    "Shares Short": 24305,
+    "Current Price": 109.67,
+    "Dollar Value Shorted": 2665529.35
+  },
+  {
+    "Ticker": "FDXF",
+    "Name": "FedEx Freight Holding Company, ",
+    "Short % of Float": 0.040599998,
+    "Shares Short": 4854267,
+    "Current Price": 121.21,
+    "Dollar Value Shorted": 588385703.0699999
+  },
+  {
+    "Ticker": "FDX",
+    "Name": "FedEx Corporation",
+    "Short % of Float": 0.019,
+    "Shares Short": 4435826,
+    "Current Price": 297.66,
+    "Dollar Value Shorted": 1320367967.16
+  },
+  {
+    "Ticker": "FERG",
+    "Name": "Ferguson Enterprises Inc.",
+    "Short % of Float": 0.0336,
+    "Shares Short": 5844507,
+    "Current Price": 248.33,
+    "Dollar Value Shorted": 1451366423.3100002
+  },
+  {
+    "Ticker": "FIS",
+    "Name": "Fidelity National Information S",
+    "Short % of Float": 0.0542,
+    "Shares Short": 24136105,
+    "Current Price": 22.91,
+    "Dollar Value Shorted": 552958165.55
+  },
+  {
+    "Ticker": "FITB",
+    "Name": "Fifth Third Bancorp",
+    "Short % of Float": 0.0001,
+    "Shares Short": 44379,
+    "Current Price": 46.32,
+    "Dollar Value Shorted": 2055635.28
+  },
+  {
+    "Ticker": "FSLR",
+    "Name": "First Solar, Inc.",
+    "Short % of Float": 0.1428,
+    "Shares Short": 11739546,
+    "Current Price": 144.56,
+    "Dollar Value Shorted": 1697068769.76
+  },
+  {
+    "Ticker": "FE",
+    "Name": "FirstEnergy Corp.",
+    "Short % of Float": 0.076,
+    "Shares Short": 33520929,
+    "Current Price": 44.64,
+    "Dollar Value Shorted": 1496374270.56
+  },
+  {
+    "Ticker": "F",
+    "Name": "Ford Motor Company",
+    "Short % of Float": 0.0,
+    "Shares Short": 26442,
+    "Current Price": 11.67,
+    "Dollar Value Shorted": 308578.14
+  },
+  {
+    "Ticker": "FTNT",
+    "Name": "Fortinet, Inc.",
+    "Short % of Float": 0.0208,
+    "Shares Short": 12647989,
+    "Current Price": 173.11,
+    "Dollar Value Shorted": 2189493375.79
+  },
+  {
+    "Ticker": "FTV",
+    "Name": "Fortive Corporation",
+    "Short % of Float": 0.0708,
+    "Shares Short": 15169171,
+    "Current Price": 63.91,
+    "Dollar Value Shorted": 969461718.6099999
+  },
+  {
+    "Ticker": "FISV",
+    "Name": "Fiserv, Inc.",
+    "Short % of Float": 0.0,
+    "Shares Short": 0,
+    "Current Price": 48.66,
+    "Dollar Value Shorted": 0.0
+  },
+  {
+    "Ticker": "FOXA",
+    "Name": "Fox Corporation",
+    "Short % of Float": 0.071,
+    "Shares Short": 24502485,
+    "Current Price": 70.47,
+    "Dollar Value Shorted": 1726690117.95
+  },
+  {
+    "Ticker": "BEN",
+    "Name": "Franklin Templeton, Inc.",
+    "Short % of Float": 0.0369,
+    "Shares Short": 14416975,
+    "Current Price": 31.72,
+    "Dollar Value Shorted": 457306447.0
+  },
+  {
+    "Ticker": "FLEX",
+    "Name": "Flex Ltd.",
+    "Short % of Float": 0.0313,
+    "Shares Short": 11481968,
+    "Current Price": 70.91,
+    "Dollar Value Shorted": 814186350.88
+  },
+  {
+    "Ticker": "FOX",
+    "Name": "Fox Corporation",
+    "Short % of Float": 0.0429,
+    "Shares Short": 9329429,
+    "Current Price": 63.19,
+    "Dollar Value Shorted": 589526618.51
+  },
+  {
+    "Ticker": "FCX",
+    "Name": "Freeport-McMoRan, Inc.",
+    "Short % of Float": 0.0177,
+    "Shares Short": 25263652,
+    "Current Price": 51.04,
+    "Dollar Value Shorted": 1289456798.08
+  },
+  {
+    "Ticker": "IT",
+    "Name": "Gartner, Inc.",
+    "Short % of Float": 0.1417,
+    "Shares Short": 6307662,
+    "Current Price": 178.99,
+    "Dollar Value Shorted": 1129008421.38
+  },
+  {
+    "Ticker": "GEV",
+    "Name": "GE Vernova Inc.",
+    "Short % of Float": 0.0402,
+    "Shares Short": 10638054,
+    "Current Price": 684.93,
+    "Dollar Value Shorted": 7286322326.219999
+  },
+  {
+    "Ticker": "GEHC",
+    "Name": "GE HealthCare Technologies Inc.",
+    "Short % of Float": 0.045700002,
+    "Shares Short": 18223444,
+    "Current Price": 78.41,
+    "Dollar Value Shorted": 1428900244.04
+  },
+  {
+    "Ticker": "GRMN",
+    "Name": "Garmin Ltd.",
+    "Short % of Float": 0.0224,
+    "Shares Short": 3681102,
+    "Current Price": 275.48,
+    "Dollar Value Shorted": 1014069978.96
+  },
+  {
+    "Ticker": "GD",
+    "Name": "General Dynamics Corporation",
+    "Short % of Float": 0.0108,
+    "Shares Short": 2616899,
+    "Current Price": 372.24,
+    "Dollar Value Shorted": 974114483.76
+  },
+  {
+    "Ticker": "GIS",
+    "Name": "General Mills, Inc.",
+    "Short % of Float": 0.0952,
+    "Shares Short": 39125056,
+    "Current Price": 31.54,
+    "Dollar Value Shorted": 1234004266.24
+  },
+  {
+    "Ticker": "GM",
+    "Name": "General Motors Company",
+    "Short % of Float": 0.0225,
+    "Shares Short": 18939825,
+    "Current Price": 84.13,
+    "Dollar Value Shorted": 1593407477.25
+  },
+  {
+    "Ticker": "GE",
+    "Name": "GE Aerospace",
+    "Short % of Float": 0.013200001,
+    "Shares Short": 13585169,
+    "Current Price": 346.19,
+    "Dollar Value Shorted": 4703049656.11
+  },
+  {
+    "Ticker": "GNRC",
+    "Name": "Generac Holdlings Inc.",
+    "Short % of Float": 0.062,
+    "Shares Short": 3607605,
+    "Current Price": 205.56,
+    "Dollar Value Shorted": 741579283.8
+  },
+  {
+    "Ticker": "GPC",
+    "Name": "Genuine Parts Company",
+    "Short % of Float": 0.0515,
+    "Shares Short": 6193022,
+    "Current Price": 121.91,
+    "Dollar Value Shorted": 754991312.02
+  },
+  {
+    "Ticker": "GEN",
+    "Name": "Gen Digital Inc.",
+    "Short % of Float": 0.0587,
+    "Shares Short": 31418904,
+    "Current Price": 31.32,
+    "Dollar Value Shorted": 984040073.28
+  },
+  {
+    "Ticker": "GPN",
+    "Name": "Global Payments Inc.",
+    "Short % of Float": 0.051799998,
+    "Shares Short": 11416603,
+    "Current Price": 86.78,
+    "Dollar Value Shorted": 990732808.34
+  },
+  {
+    "Ticker": "GILD",
+    "Name": "Gilead Sciences, Inc.",
+    "Short % of Float": 0.0178,
+    "Shares Short": 22100705,
+    "Current Price": 166.23,
+    "Dollar Value Shorted": 3673800192.1499996
+  },
+  {
+    "Ticker": "GL",
+    "Name": "Globe Life Inc.",
+    "Short % of Float": 0.0001,
+    "Shares Short": 5074,
+    "Current Price": 147.35,
+    "Dollar Value Shorted": 747653.9
+  },
+  {
+    "Ticker": "GDDY",
+    "Name": "GoDaddy Inc.",
+    "Short % of Float": 0.0548,
+    "Shares Short": 4782466,
+    "Current Price": 102.85,
+    "Dollar Value Shorted": 491876628.09999996
+  },
+  {
+    "Ticker": "GS",
+    "Name": "Goldman Sachs Group, Inc. (The)",
+    "Short % of Float": 0.0199,
+    "Shares Short": 5708772,
+    "Current Price": 792.53,
+    "Dollar Value Shorted": 4524373073.16
+  },
+  {
+    "Ticker": "HAL",
+    "Name": "Halliburton Company",
+    "Short % of Float": 0.049099997,
+    "Shares Short": 29809864,
+    "Current Price": 27.82,
+    "Dollar Value Shorted": 829310416.48
+  },
+  {
+    "Ticker": "HIG",
+    "Name": "The Hartford Insurance Group, I",
+    "Short % of Float": 0.0,
+    "Shares Short": 3310,
+    "Current Price": 126.02,
+    "Dollar Value Shorted": 417126.2
+  },
+  {
+    "Ticker": "HAS",
+    "Name": "Hasbro, Inc.",
+    "Short % of Float": 0.0558,
+    "Shares Short": 6849626,
+    "Current Price": 118.85,
+    "Dollar Value Shorted": 814078050.0999999
+  },
+  {
+    "Ticker": "HCA",
+    "Name": "HCA Healthcare, Inc.",
+    "Short % of Float": 0.0334,
+    "Shares Short": 4449729,
+    "Current Price": 481.3,
+    "Dollar Value Shorted": 2141654567.7
+  },
+  {
+    "Ticker": "DOC",
+    "Name": "Healthpeak Properties, Inc.",
+    "Short % of Float": 0.0467,
+    "Shares Short": 24793887,
+    "Current Price": 20.04,
+    "Dollar Value Shorted": 496869495.47999996
+  },
+  {
+    "Ticker": "HSIC",
+    "Name": "Henry Schein, Inc.",
+    "Short % of Float": 0.113800004,
+    "Shares Short": 10360326,
+    "Current Price": 86.68,
+    "Dollar Value Shorted": 898033057.6800001
+  },
+  {
+    "Ticker": "HSY",
+    "Name": "The Hershey Company",
+    "Short % of Float": 0.0883,
+    "Shares Short": 11011096,
+    "Current Price": 179.65,
+    "Dollar Value Shorted": 1978143396.4
+  },
+  {
+    "Ticker": "HLT",
+    "Name": "Hilton Worldwide Holdings Inc.",
+    "Short % of Float": 0.0335,
+    "Shares Short": 6438293,
+    "Current Price": 365.18,
+    "Dollar Value Shorted": 2351135837.7400002
+  },
+  {
+    "Ticker": "HONA",
+    "Name": "Honeywell Aerospace Inc.",
+    "Short % of Float": 0.0,
+    "Shares Short": 9161543,
+    "Current Price": 162.01,
+    "Dollar Value Shorted": 1484261581.4299998
+  },
+  {
+    "Ticker": "HD",
+    "Name": "Home Depot, Inc. (The)",
+    "Short % of Float": 0.014099999,
+    "Shares Short": 12626451,
+    "Current Price": 346.02,
+    "Dollar Value Shorted": 4369004575.0199995
+  },
+  {
+    "Ticker": "HON",
+    "Name": "Honeywell International Inc.",
+    "Short % of Float": 0.025899999,
+    "Shares Short": 8229865,
+    "Current Price": 227.76,
+    "Dollar Value Shorted": 1874434052.3999999
+  },
+  {
+    "Ticker": "HRL",
+    "Name": "Hormel Foods Corporation",
+    "Short % of Float": 0.0746,
+    "Shares Short": 21774217,
+    "Current Price": 18.62,
+    "Dollar Value Shorted": 405435920.54
+  },
+  {
+    "Ticker": "HST",
+    "Name": "Host Hotels & Resorts, Inc.",
+    "Short % of Float": 0.082399994,
+    "Shares Short": 40249437,
+    "Current Price": 25.06,
+    "Dollar Value Shorted": 1008650891.2199999
+  },
+  {
+    "Ticker": "HWM",
+    "Name": "Howmet Aerospace Inc.",
+    "Short % of Float": 0.0274,
+    "Shares Short": 10793693,
+    "Current Price": 234.27,
+    "Dollar Value Shorted": 2528638459.11
+  },
+  {
+    "Ticker": "HPE",
+    "Name": "Hewlett Packard Enterprise Comp",
+    "Short % of Float": 0.0436,
+    "Shares Short": 50363097,
+    "Current Price": 42.14,
+    "Dollar Value Shorted": 2122300907.58
+  },
+  {
+    "Ticker": "HPQ",
+    "Name": "HP Inc.",
+    "Short % of Float": 0.1089,
+    "Shares Short": 82622458,
+    "Current Price": 28.39,
+    "Dollar Value Shorted": 2345651582.62
+  },
+  {
+    "Ticker": "HUBB",
+    "Name": "Hubbell Inc",
+    "Short % of Float": 0.0699,
+    "Shares Short": 3205414,
+    "Current Price": 429.44,
+    "Dollar Value Shorted": 1376532988.16
+  },
+  {
+    "Ticker": "HUM",
+    "Name": "Humana Inc.",
+    "Short % of Float": 0.0318,
+    "Shares Short": 3362875,
+    "Current Price": 414.77,
+    "Dollar Value Shorted": 1394819663.75
+  },
+  {
+    "Ticker": "HII",
+    "Name": "Huntington Ingalls Industries, ",
+    "Short % of Float": 0.041100003,
+    "Shares Short": 1406137,
+    "Current Price": 308.67,
+    "Dollar Value Shorted": 434032307.79
+  },
+  {
+    "Ticker": "HBAN",
+    "Name": "Huntington Bancshares Incorpora",
+    "Short % of Float": 0.0276,
+    "Shares Short": 55293039,
+    "Current Price": 12.64,
+    "Dollar Value Shorted": 698904012.96
+  },
+  {
+    "Ticker": "IEX",
+    "Name": "IDEX Corporation",
+    "Short % of Float": 0.031400003,
+    "Shares Short": 2015237,
+    "Current Price": 226.04,
+    "Dollar Value Shorted": 455524171.47999996
+  },
+  {
+    "Ticker": "ITW",
+    "Name": "Illinois Tool Works Inc.",
+    "Short % of Float": 0.031400003,
+    "Shares Short": 8886914,
+    "Current Price": 274.45,
+    "Dollar Value Shorted": 2439013547.2999997
+  },
+  {
+    "Ticker": "IDXX",
+    "Name": "IDEXX Laboratories, Inc.",
+    "Short % of Float": 0.0309,
+    "Shares Short": 2131764,
+    "Current Price": 710.58,
+    "Dollar Value Shorted": 1514788863.1200001
+  },
+  {
+    "Ticker": "IBM",
+    "Name": "International Business Machines",
+    "Short % of Float": 0.0207,
+    "Shares Short": 17628125,
+    "Current Price": 275.3,
+    "Dollar Value Shorted": 4853022812.5
+  },
+  {
+    "Ticker": "IR",
+    "Name": "Ingersoll Rand Inc.",
+    "Short % of Float": 0.045900002,
+    "Shares Short": 15490976,
+    "Current Price": 85.06,
+    "Dollar Value Shorted": 1317662418.56
+  },
+  {
+    "Ticker": "INCY",
+    "Name": "Incyte Corporation",
+    "Short % of Float": 0.073699996,
+    "Shares Short": 8849020,
+    "Current Price": 116.58,
+    "Dollar Value Shorted": 1031618751.6
+  },
+  {
+    "Ticker": "ILMN",
+    "Name": "Illumina, Inc.",
+    "Short % of Float": 0.0792,
+    "Shares Short": 7325052,
+    "Current Price": 198.65,
+    "Dollar Value Shorted": 1455121579.8
+  },
+  {
+    "Ticker": "INTC",
+    "Name": "Intel Corporation",
+    "Short % of Float": 0.0337,
+    "Shares Short": 179277408,
+    "Current Price": 54.65,
+    "Dollar Value Shorted": 9797510347.199999
+  },
+  {
+    "Ticker": "IBKR",
+    "Name": "Interactive Brokers Group, Inc.",
+    "Short % of Float": 0.043,
+    "Shares Short": 16806150,
+    "Current Price": 77.12,
+    "Dollar Value Shorted": 1296090288.0
+  },
+  {
+    "Ticker": "PODD",
+    "Name": "Insulet Corporation",
+    "Short % of Float": 0.11270001,
+    "Shares Short": 6930529,
+    "Current Price": 134.8,
+    "Dollar Value Shorted": 934235309.2
+  },
+  {
+    "Ticker": "IP",
+    "Name": "International Paper Company",
+    "Short % of Float": 0.1709,
+    "Shares Short": 49486138,
+    "Current Price": 30.31,
+    "Dollar Value Shorted": 1499924842.78
+  },
+  {
+    "Ticker": "ICE",
+    "Name": "Intercontinental Exchange Inc.",
+    "Short % of Float": 0.0123000005,
+    "Shares Short": 6094814,
+    "Current Price": 180.04,
+    "Dollar Value Shorted": 1097310312.56
+  },
+  {
+    "Ticker": "IFF",
+    "Name": "International Flavors & Fragran",
+    "Short % of Float": 0.069699995,
+    "Shares Short": 12630196,
+    "Current Price": 81.7,
+    "Dollar Value Shorted": 1031887013.2
+  },
+  {
+    "Ticker": "INTU",
+    "Name": "Intuit Inc.",
+    "Short % of Float": 0.0309,
+    "Shares Short": 7955487,
+    "Current Price": 277.49,
+    "Dollar Value Shorted": 2207568087.63
+  },
+  {
+    "Ticker": "ISRG",
+    "Name": "Intuitive Surgical, Inc.",
+    "Short % of Float": 0.021300001,
+    "Shares Short": 7361566,
+    "Current Price": 402.67,
+    "Dollar Value Shorted": 2964281781.2200003
+  },
+  {
+    "Ticker": "IVZ",
+    "Name": "Invesco Ltd",
+    "Short % of Float": 0.0471,
+    "Shares Short": 14310695,
+    "Current Price": 27.75,
+    "Dollar Value Shorted": 397121786.25
+  },
+  {
+    "Ticker": "INVH",
+    "Name": "Invitation Homes Inc.",
+    "Short % of Float": 0.0423,
+    "Shares Short": 17609025,
+    "Current Price": 27.24,
+    "Dollar Value Shorted": 479669841.0
+  },
+  {
+    "Ticker": "IQV",
+    "Name": "IQVIA Holdings, Inc.",
+    "Short % of Float": 0.0218,
+    "Shares Short": 3096630,
+    "Current Price": 255.74,
+    "Dollar Value Shorted": 791932156.2
+  },
+  {
+    "Ticker": "IRM",
+    "Name": "Iron Mountain Incorporated (Del",
+    "Short % of Float": 0.0306,
+    "Shares Short": 6701121,
+    "Current Price": 102.46,
+    "Dollar Value Shorted": 686596857.66
+  },
+  {
+    "Ticker": "JBHT",
+    "Name": "J.B. Hunt Transport Services, I",
+    "Short % of Float": 0.037100002,
+    "Shares Short": 2322646,
+    "Current Price": 221.88,
+    "Dollar Value Shorted": 515348694.48
+  },
+  {
+    "Ticker": "JBL",
+    "Name": "Jabil Inc.",
+    "Short % of Float": 0.0402,
+    "Shares Short": 3465624,
+    "Current Price": 233.01,
+    "Dollar Value Shorted": 807525048.24
+  },
+  {
+    "Ticker": "JKHY",
+    "Name": "Jack Henry & Associates, Inc.",
+    "Short % of Float": 0.0514,
+    "Shares Short": 3560956,
+    "Current Price": 153.46,
+    "Dollar Value Shorted": 546464307.76
+  },
+  {
+    "Ticker": "J",
+    "Name": "Jacobs Solutions Inc.",
+    "Short % of Float": 0.0322,
+    "Shares Short": 3264208,
+    "Current Price": 149.75,
+    "Dollar Value Shorted": 488815148.0
+  },
+  {
+    "Ticker": "JNJ",
+    "Name": "Johnson & Johnson",
+    "Short % of Float": 0.0107,
+    "Shares Short": 23063319,
+    "Current Price": 258.48,
+    "Dollar Value Shorted": 5961406695.120001
+  },
+  {
+    "Ticker": "JCI",
+    "Name": "Johnson Controls International ",
+    "Short % of Float": 0.0227,
+    "Shares Short": 10664056,
+    "Current Price": 134.19,
+    "Dollar Value Shorted": 1431009674.6399999
+  },
+  {
+    "Ticker": "JPM",
+    "Name": "JP Morgan Chase & Co.",
+    "Short % of Float": 0.0098,
+    "Shares Short": 25947928,
+    "Current Price": 302.9,
+    "Dollar Value Shorted": 7859627391.2
+  },
+  {
+    "Ticker": "KDP",
+    "Name": "Keurig Dr Pepper Inc.",
+    "Short % of Float": 0.0479,
+    "Shares Short": 61642174,
+    "Current Price": 32.94,
+    "Dollar Value Shorted": 2030493211.56
+  },
+  {
+    "Ticker": "KEY",
+    "Name": "KeyCorp",
+    "Short % of Float": 0.0,
+    "Shares Short": 19189,
+    "Current Price": 17.91,
+    "Dollar Value Shorted": 343674.99
+  },
+  {
+    "Ticker": "KEYS",
+    "Name": "Keysight Technologies Inc.",
+    "Short % of Float": 0.0183,
+    "Shares Short": 2716329,
+    "Current Price": 295.84,
+    "Dollar Value Shorted": 803598771.3599999
+  },
+  {
+    "Ticker": "KMB",
+    "Name": "Kimberly-Clark Corporation",
+    "Short % of Float": 0.0358,
+    "Shares Short": 20477870,
+    "Current Price": 104.65,
+    "Dollar Value Shorted": 2143009095.5
+  },
+  {
+    "Ticker": "KMI",
+    "Name": "Kinder Morgan, Inc.",
+    "Short % of Float": 0.024500001,
+    "Shares Short": 47762620,
+    "Current Price": 31.03,
+    "Dollar Value Shorted": 1482074098.6000001
+  },
+  {
+    "Ticker": "KIM",
+    "Name": "Kimco Realty Corporation (HC)",
+    "Short % of Float": 0.0655,
+    "Shares Short": 35716795,
+    "Current Price": 24.91,
+    "Dollar Value Shorted": 889705363.45
+  },
+  {
+    "Ticker": "KKR",
+    "Name": "KKR & Co. Inc.",
+    "Short % of Float": 0.0189,
+    "Shares Short": 12968808,
+    "Current Price": 90.1,
+    "Dollar Value Shorted": 1168489600.8
+  },
+  {
+    "Ticker": "KLAC",
+    "Name": "KLA Corporation",
+    "Short % of Float": 0.02,
+    "Shares Short": 26098109,
+    "Current Price": 142.1,
+    "Dollar Value Shorted": 3708541288.8999996
+  },
+  {
+    "Ticker": "KR",
+    "Name": "Kroger Company (The)",
+    "Short % of Float": 0.048,
+    "Shares Short": 27863032,
+    "Current Price": 66.92,
+    "Dollar Value Shorted": 1864594101.44
+  },
+  {
+    "Ticker": "KHC",
+    "Name": "The Kraft Heinz Company",
+    "Short % of Float": 0.13,
+    "Shares Short": 111297485,
+    "Current Price": 24.57,
+    "Dollar Value Shorted": 2734579206.45
+  },
+  {
+    "Ticker": "LHX",
+    "Name": "L3Harris Technologies, Inc.",
+    "Short % of Float": 0.026600001,
+    "Shares Short": 4335391,
+    "Current Price": 265.89,
+    "Dollar Value Shorted": 1152737112.99
+  },
+  {
+    "Ticker": "LH",
+    "Name": "Labcorp Holdings Inc.",
+    "Short % of Float": 0.026400002,
+    "Shares Short": 2135221,
+    "Current Price": 377.94,
+    "Dollar Value Shorted": 806985424.74
+  },
+  {
+    "Ticker": "LRCX",
+    "Name": "Lam Research Corporation",
+    "Short % of Float": 0.025799999,
+    "Shares Short": 32195567,
+    "Current Price": 182.15,
+    "Dollar Value Shorted": 5864422529.05
+  },
+  {
+    "Ticker": "LDOS",
+    "Name": "Leidos Holdings, Inc.",
+    "Short % of Float": 0.0357,
+    "Shares Short": 3786272,
+    "Current Price": 141.58,
+    "Dollar Value Shorted": 536060389.76000005
+  },
+  {
+    "Ticker": "LII",
+    "Name": "Lennox International, Inc.",
+    "Short % of Float": 0.0765,
+    "Shares Short": 2063038,
+    "Current Price": 358.58,
+    "Dollar Value Shorted": 739764166.04
+  },
+  {
+    "Ticker": "LVS",
+    "Name": "Las Vegas Sands Corp.",
+    "Short % of Float": 0.19590001,
+    "Shares Short": 20856080,
+    "Current Price": 37.85,
+    "Dollar Value Shorted": 789402628.0
+  },
+  {
+    "Ticker": "LEN",
+    "Name": "Lennar Corporation",
+    "Short % of Float": 0.0022,
+    "Shares Short": 396182,
+    "Current Price": 75.91,
+    "Dollar Value Shorted": 30074175.619999997
+  },
+  {
+    "Ticker": "LIN",
+    "Name": "Linde plc",
+    "Short % of Float": 0.0156,
+    "Shares Short": 7139010,
+    "Current Price": 504.56,
+    "Dollar Value Shorted": 3602058885.6
+  },
+  {
+    "Ticker": "LYV",
+    "Name": "Live Nation Entertainment, Inc.",
+    "Short % of Float": 0.1723,
+    "Shares Short": 27572938,
+    "Current Price": 195.93,
+    "Dollar Value Shorted": 5402365742.34
+  },
+  {
+    "Ticker": "LLY",
+    "Name": "Eli Lilly and Company",
+    "Short % of Float": 0.0089,
+    "Shares Short": 7914138,
+    "Current Price": 1374.86,
+    "Dollar Value Shorted": 10880831770.679998
+  },
+  {
+    "Ticker": "LMT",
+    "Name": "Lockheed Martin Corporation",
+    "Short % of Float": 0.0165,
+    "Shares Short": 3192758,
+    "Current Price": 610.34,
+    "Dollar Value Shorted": 1948667917.72
+  },
+  {
+    "Ticker": "LOW",
+    "Name": "Lowe's Companies, Inc.",
+    "Short % of Float": 0.021,
+    "Shares Short": 10594535,
+    "Current Price": 228.63,
+    "Dollar Value Shorted": 2422228537.0499997
+  },
+  {
+    "Ticker": "L",
+    "Name": "Loews Corporation",
+    "Short % of Float": 0.025799999,
+    "Shares Short": 4219137,
+    "Current Price": 105.33,
+    "Dollar Value Shorted": 444401700.21
+  },
+  {
+    "Ticker": "LITE",
+    "Name": "Lumentum Holdings Inc.",
+    "Short % of Float": 0.0749,
+    "Shares Short": 6772454,
+    "Current Price": 574.78,
+    "Dollar Value Shorted": 3892671110.12
+  },
+  {
+    "Ticker": "LYB",
+    "Name": "LyondellBasell Industries NV",
+    "Short % of Float": 0.045,
+    "Shares Short": 11626792,
+    "Current Price": 47.41,
+    "Dollar Value Shorted": 551226208.7199999
+  },
+  {
+    "Ticker": "LULU",
+    "Name": "lululemon athletica inc.",
+    "Short % of Float": 0.1228,
+    "Shares Short": 12752321,
+    "Current Price": 95.68,
+    "Dollar Value Shorted": 1220142073.28
+  },
+  {
+    "Ticker": "MTB",
+    "Name": "M&T Bank Corporation",
+    "Short % of Float": 0.044499997,
+    "Shares Short": 5495183,
+    "Current Price": 190.81,
+    "Dollar Value Shorted": 1048535868.23
+  },
+  {
+    "Ticker": "MPC",
+    "Name": "Marathon Petroleum Corporation",
+    "Short % of Float": 0.028800001,
+    "Shares Short": 6711460,
+    "Current Price": 347.71,
+    "Dollar Value Shorted": 2333641756.6
+  },
+  {
+    "Ticker": "MRSH",
+    "Name": "Marsh",
+    "Short % of Float": 0.0159,
+    "Shares Short": 7508825,
+    "Current Price": 210.65,
+    "Dollar Value Shorted": 1581733986.25
+  },
+  {
+    "Ticker": "MLM",
+    "Name": "Martin Marietta Materials, Inc.",
+    "Short % of Float": 0.0678,
+    "Shares Short": 4315400,
+    "Current Price": 561.0,
+    "Dollar Value Shorted": 2420939400.0
+  },
+  {
+    "Ticker": "MAS",
+    "Name": "Masco Corporation",
+    "Short % of Float": 0.050300002,
+    "Shares Short": 8316489,
+    "Current Price": 83.09,
+    "Dollar Value Shorted": 691017071.01
+  },
+  {
+    "Ticker": "MA",
+    "Name": "Mastercard Incorporated",
+    "Short % of Float": 0.0093,
+    "Shares Short": 8014242,
+    "Current Price": 661.33,
+    "Dollar Value Shorted": 5300058661.860001
+  },
+  {
+    "Ticker": "MCK",
+    "Name": "McKesson Corporation",
+    "Short % of Float": 0.0164,
+    "Shares Short": 1892155,
+    "Current Price": 1071.0,
+    "Dollar Value Shorted": 2026498005.0
+  },
+  {
+    "Ticker": "MCD",
+    "Name": "McDonald's Corporation",
+    "Short % of Float": 0.0175,
+    "Shares Short": 11055268,
+    "Current Price": 283.78,
+    "Dollar Value Shorted": 3137263953.0399995
+  },
+  {
+    "Ticker": "MAR",
+    "Name": "Marriott International",
+    "Short % of Float": 0.0328,
+    "Shares Short": 7475207,
+    "Current Price": 417.82,
+    "Dollar Value Shorted": 3123290988.74
+  },
+  {
+    "Ticker": "MDT",
+    "Name": "Medtronic plc.",
+    "Short % of Float": 0.0159,
+    "Shares Short": 19431401,
+    "Current Price": 91.3,
+    "Dollar Value Shorted": 1774086911.3
+  },
+  {
+    "Ticker": "META",
+    "Name": "Meta Platforms, Inc.",
+    "Short % of Float": 0.026800001,
+    "Shares Short": 59306095,
+    "Current Price": 687.34,
+    "Dollar Value Shorted": 40763451337.3
+  },
+  {
+    "Ticker": "MET",
+    "Name": "MetLife, Inc.",
+    "Short % of Float": 0.0217,
+    "Shares Short": 13625089,
+    "Current Price": 88.72,
+    "Dollar Value Shorted": 1208817896.08
+  },
+  {
+    "Ticker": "MTD",
+    "Name": "Mettler-Toledo International, I",
+    "Short % of Float": 0.033299997,
+    "Shares Short": 576506,
+    "Current Price": 1669.49,
+    "Dollar Value Shorted": 962471001.94
+  },
+  {
+    "Ticker": "MGM",
+    "Name": "MGM Resorts International",
+    "Short % of Float": 0.18059999,
+    "Shares Short": 21902553,
+    "Current Price": 33.26,
+    "Dollar Value Shorted": 728478912.78
+  },
+  {
+    "Ticker": "MRVL",
+    "Name": "Marvell Technology, Inc.",
+    "Short % of Float": 0.0479,
+    "Shares Short": 35980548,
+    "Current Price": 148.86,
+    "Dollar Value Shorted": 5356064375.280001
+  },
+  {
+    "Ticker": "MKC",
+    "Name": "McCormick & Company, Incorporat",
+    "Short % of Float": 0.0,
+    "Shares Short": 2025,
+    "Current Price": 48.46,
+    "Dollar Value Shorted": 98131.5
+  },
+  {
+    "Ticker": "MSFT",
+    "Name": "Microsoft Corporation",
+    "Short % of Float": 0.0108,
+    "Shares Short": 80190741,
+    "Current Price": 439.91,
+    "Dollar Value Shorted": 35276708873.310005
+  },
+  {
+    "Ticker": "MU",
+    "Name": "Micron Technology, Inc.",
+    "Short % of Float": 0.0216,
+    "Shares Short": 24407771,
+    "Current Price": 756.75,
+    "Dollar Value Shorted": 18470580704.25
+  },
+  {
+    "Ticker": "MRK",
+    "Name": "Merck & Company, Inc.",
+    "Short % of Float": 0.0117,
+    "Shares Short": 28787938,
+    "Current Price": 139.17,
+    "Dollar Value Shorted": 4006417331.4599996
+  },
+  {
+    "Ticker": "MAA",
+    "Name": "Mid-America Apartment Communiti",
+    "Short % of Float": 0.037100002,
+    "Shares Short": 4279992,
+    "Current Price": 115.14,
+    "Dollar Value Shorted": 492798278.88
+  },
+  {
+    "Ticker": "MDLZ",
+    "Name": "Mondelez International, Inc.",
+    "Short % of Float": 0.0297,
+    "Shares Short": 33553553,
+    "Current Price": 64.59,
+    "Dollar Value Shorted": 2167223988.27
+  },
+  {
+    "Ticker": "MCHP",
+    "Name": "Microchip Technology Incorporat",
+    "Short % of Float": 0.0949,
+    "Shares Short": 38633298,
+    "Current Price": 59.5,
+    "Dollar Value Shorted": 2298681231.0
+  },
+  {
+    "Ticker": "MPWR",
+    "Name": "Monolithic Power Systems, Inc.",
+    "Short % of Float": 0.0421,
+    "Shares Short": 1521692,
+    "Current Price": 1361.21,
+    "Dollar Value Shorted": 2071342367.3200002
+  },
+  {
+    "Ticker": "MNST",
+    "Name": "Monster Beverage Corporation",
+    "Short % of Float": 0.0418,
+    "Shares Short": 58574543,
+    "Current Price": 42.74,
+    "Dollar Value Shorted": 2503475967.82
+  },
+  {
+    "Ticker": "MCO",
+    "Name": "Moody's Corporation",
+    "Short % of Float": 0.0247,
+    "Shares Short": 3641815,
+    "Current Price": 474.99,
+    "Dollar Value Shorted": 1729825706.8500001
+  },
+  {
+    "Ticker": "MSI",
+    "Name": "Motorola Solutions, Inc.",
+    "Short % of Float": 0.0195,
+    "Shares Short": 2776742,
+    "Current Price": 549.02,
+    "Dollar Value Shorted": 1524486892.84
+  },
+  {
+    "Ticker": "MOS",
+    "Name": "Mosaic Company (The)",
+    "Short % of Float": 0.1524,
+    "Shares Short": 36517858,
+    "Current Price": 20.67,
+    "Dollar Value Shorted": 754824124.86
+  },
+  {
+    "Ticker": "MRNA",
+    "Name": "Moderna, Inc.",
+    "Short % of Float": 0.090100005,
+    "Shares Short": 29920778,
+    "Current Price": 235.11,
+    "Dollar Value Shorted": 7034674115.580001
+  },
+  {
+    "Ticker": "MSCI",
+    "Name": "MSCI Inc.",
+    "Short % of Float": 0.0247,
+    "Shares Short": 1468745,
+    "Current Price": 640.46,
+    "Dollar Value Shorted": 940672422.7
+  },
+  {
+    "Ticker": "MS",
+    "Name": "Morgan Stanley",
+    "Short % of Float": 0.0,
+    "Shares Short": 16933,
+    "Current Price": 162.16,
+    "Dollar Value Shorted": 2745855.28
+  },
+  {
+    "Ticker": "NDAQ",
+    "Name": "Nasdaq, Inc.",
+    "Short % of Float": 0.0223,
+    "Shares Short": 8374074,
+    "Current Price": 111.33,
+    "Dollar Value Shorted": 932285658.42
+  },
+  {
+    "Ticker": "NTAP",
+    "Name": "NetApp, Inc.",
+    "Short % of Float": 0.0446,
+    "Shares Short": 8686244,
+    "Current Price": 164.13,
+    "Dollar Value Shorted": 1425673227.72
+  },
+  {
+    "Ticker": "NFLX",
+    "Name": "Netflix, Inc.",
+    "Short % of Float": 0.0226,
+    "Shares Short": 92383214,
+    "Current Price": 61.89,
+    "Dollar Value Shorted": 5717597114.46
+  },
+  {
+    "Ticker": "NWSA",
+    "Name": "News Corporation",
+    "Short % of Float": 0.030199999,
+    "Shares Short": 10780345,
+    "Current Price": 26.12,
+    "Dollar Value Shorted": 281582611.40000004
+  },
+  {
+    "Ticker": "NWS",
+    "Name": "News Corporation",
+    "Short % of Float": 0.0286,
+    "Shares Short": 3323643,
+    "Current Price": 29.32,
+    "Dollar Value Shorted": 97449212.76
+  },
+  {
+    "Ticker": "NEE",
+    "Name": "NextEra Energy, Inc.",
+    "Short % of Float": 0.0,
+    "Shares Short": 18102,
+    "Current Price": 80.04,
+    "Dollar Value Shorted": 1448884.08
+  },
+  {
+    "Ticker": "NI",
+    "Name": "NiSource Inc",
+    "Short % of Float": 0.0495,
+    "Shares Short": 18481583,
+    "Current Price": 42.02,
+    "Dollar Value Shorted": 776596117.6600001
+  },
+  {
+    "Ticker": "NDSN",
+    "Name": "Nordson Corporation",
+    "Short % of Float": 0.025999999,
+    "Shares Short": 1284870,
+    "Current Price": 325.99,
+    "Dollar Value Shorted": 418854771.3
+  },
+  {
+    "Ticker": "NOC",
+    "Name": "Northrop Grumman Corporation",
+    "Short % of Float": 0.0152,
+    "Shares Short": 2157569,
+    "Current Price": 568.49,
+    "Dollar Value Shorted": 1226556400.81
+  },
+  {
+    "Ticker": "NSC",
+    "Name": "Norfolk Southern Corporation",
+    "Short % of Float": 0.0321,
+    "Shares Short": 7198475,
+    "Current Price": 320.57,
+    "Dollar Value Shorted": 2307615130.75
+  },
+  {
+    "Ticker": "NTRS",
+    "Name": "Northern Trust Corporation",
+    "Short % of Float": 0.029000001,
+    "Shares Short": 4538920,
+    "Current Price": 154.38,
+    "Dollar Value Shorted": 700718469.6
+  },
+  {
+    "Ticker": "NRG",
+    "Name": "NRG Energy, Inc.",
+    "Short % of Float": 0.0395,
+    "Shares Short": 6210592,
+    "Current Price": 96.77,
+    "Dollar Value Shorted": 600998987.84
+  },
+  {
+    "Ticker": "NCLH",
+    "Name": "Norwegian Cruise Line Holdings ",
+    "Short % of Float": 0.18049999,
+    "Shares Short": 73164605,
+    "Current Price": 19.09,
+    "Dollar Value Shorted": 1396712309.45
+  },
+  {
+    "Ticker": "NEM",
+    "Name": "Newmont Corporation",
+    "Short % of Float": 0.0221,
+    "Shares Short": 19887630,
+    "Current Price": 108.16,
+    "Dollar Value Shorted": 2151046060.7999997
+  },
+  {
+    "Ticker": "NVDA",
+    "Name": "NVIDIA Corporation",
+    "Short % of Float": 0.014400001,
+    "Shares Short": 333748482,
+    "Current Price": 127.53,
+    "Dollar Value Shorted": 42562943909.46
+  },
+  {
+    "Ticker": "NUE",
+    "Name": "Nucor Corporation",
+    "Short % of Float": 0.026400002,
+    "Shares Short": 4455374,
+    "Current Price": 251.41,
+    "Dollar Value Shorted": 1120125577.34
+  },
+  {
+    "Ticker": "NVR",
+    "Name": "NVR, Inc.",
+    "Short % of Float": 0.103999995,
+    "Shares Short": 180089,
+    "Current Price": 5318.78,
+    "Dollar Value Shorted": 957853771.42
+  },
+  {
+    "Ticker": "NXPI",
+    "Name": "NXP Semiconductors N.V.",
+    "Short % of Float": 0.032,
+    "Shares Short": 7243556,
+    "Current Price": 252.0,
+    "Dollar Value Shorted": 1825376112.0
+  },
+  {
+    "Ticker": "NKE",
+    "Name": "Nike, Inc.",
+    "Short % of Float": 0.089899994,
+    "Shares Short": 85961677,
+    "Current Price": 34.16,
+    "Dollar Value Shorted": 2936450886.3199997
+  },
+  {
+    "Ticker": "ORLY",
+    "Name": "O'Reilly Automotive, Inc.",
+    "Short % of Float": 0.0311,
+    "Shares Short": 24794529,
+    "Current Price": 90.59,
+    "Dollar Value Shorted": 2246136382.11
+  },
+  {
+    "Ticker": "OXY",
+    "Name": "Occidental Petroleum Corporatio",
+    "Short % of Float": 0.0001,
+    "Shares Short": 109144,
+    "Current Price": 50.11,
+    "Dollar Value Shorted": 5469205.84
+  },
+  {
+    "Ticker": "OKTA",
+    "Name": "Okta, Inc.",
+    "Short % of Float": 0.048600003,
+    "Shares Short": 7266922,
+    "Current Price": 195.5,
+    "Dollar Value Shorted": 1420683251.0
+  },
+  {
+    "Ticker": "ODFL",
+    "Name": "Old Dominion Freight Line, Inc.",
+    "Short % of Float": 0.0633,
+    "Shares Short": 10492892,
+    "Current Price": 169.13,
+    "Dollar Value Shorted": 1774662823.96
+  },
+  {
+    "Ticker": "OMC",
+    "Name": "Omnicom Group Inc.",
+    "Short % of Float": 0.0911,
+    "Shares Short": 24655178,
+    "Current Price": 89.95,
+    "Dollar Value Shorted": 2217733261.1
+  },
+  {
+    "Ticker": "ON",
+    "Name": "ON Semiconductor Corporation",
+    "Short % of Float": 0.1029,
+    "Shares Short": 29169008,
+    "Current Price": 63.77,
+    "Dollar Value Shorted": 1860107640.16
+  },
+  {
+    "Ticker": "ORCL",
+    "Name": "Oracle Corporation",
+    "Short % of Float": 0.026199998,
+    "Shares Short": 51259257,
+    "Current Price": 97.18,
+    "Dollar Value Shorted": 4981374595.26
+  },
+  {
+    "Ticker": "OTIS",
+    "Name": "Otis Worldwide Corporation",
+    "Short % of Float": 0.045700002,
+    "Shares Short": 15178861,
+    "Current Price": 70.95,
+    "Dollar Value Shorted": 1076940187.95
+  },
+  {
+    "Ticker": "PCAR",
+    "Name": "PACCAR Inc.",
+    "Short % of Float": 0.0295,
+    "Shares Short": 13418182,
+    "Current Price": 107.06,
+    "Dollar Value Shorted": 1436550564.92
+  },
+  {
+    "Ticker": "PANW",
+    "Name": "Palo Alto Networks, Inc.",
+    "Short % of Float": 0.0291,
+    "Shares Short": 23703170,
+    "Current Price": 439.82,
+    "Dollar Value Shorted": 10425128229.4
+  },
+  {
+    "Ticker": "PH",
+    "Name": "Parker-Hannifin Corporation",
+    "Short % of Float": 0.0150999995,
+    "Shares Short": 1899393,
+    "Current Price": 935.62,
+    "Dollar Value Shorted": 1777110078.66
+  },
+  {
+    "Ticker": "OKE",
+    "Name": "ONEOK, Inc.",
+    "Short % of Float": 0.045700002,
+    "Shares Short": 25600985,
+    "Current Price": 87.23,
+    "Dollar Value Shorted": 2233173921.55
+  },
+  {
+    "Ticker": "PLTR",
+    "Name": "Palantir Technologies Inc.",
+    "Short % of Float": 0.024500001,
+    "Shares Short": 52661487,
+    "Current Price": 179.83,
+    "Dollar Value Shorted": 9470115207.210001
+  },
+  {
+    "Ticker": "PKG",
+    "Name": "Packaging Corporation of Americ",
+    "Short % of Float": 0.035,
+    "Shares Short": 2681268,
+    "Current Price": 240.99,
+    "Dollar Value Shorted": 646158775.32
+  },
+  {
+    "Ticker": "PAYX",
+    "Name": "Paychex, Inc.",
+    "Short % of Float": 0.0637,
+    "Shares Short": 20336426,
+    "Current Price": 110.62,
+    "Dollar Value Shorted": 2249615444.12
+  },
+  {
+    "Ticker": "PYPL",
+    "Name": "PayPal Holdings, Inc.",
+    "Short % of Float": 0.039,
+    "Shares Short": 28809854,
+    "Current Price": 55.49,
+    "Dollar Value Shorted": 1598658798.46
+  },
+  {
+    "Ticker": "PEP",
+    "Name": "Pepsico, Inc.",
+    "Short % of Float": 0.0241,
+    "Shares Short": 29531490,
+    "Current Price": 133.97,
+    "Dollar Value Shorted": 3956333715.3
+  },
+  {
+    "Ticker": "PNR",
+    "Name": "Pentair plc.",
+    "Short % of Float": 0.0537,
+    "Shares Short": 7471000,
+    "Current Price": 68.68,
+    "Dollar Value Shorted": 513108280.00000006
+  },
+  {
+    "Ticker": "PFE",
+    "Name": "Pfizer, Inc.",
+    "Short % of Float": 0.028399998,
+    "Shares Short": 162031793,
+    "Current Price": 27.82,
+    "Dollar Value Shorted": 4507724481.26
+  },
+  {
+    "Ticker": "PCG",
+    "Name": "Pacific Gas & Electric Co.",
+    "Short % of Float": 0.0,
+    "Shares Short": 1933,
+    "Current Price": 13.59,
+    "Dollar Value Shorted": 26269.47
+  },
+  {
+    "Ticker": "PM",
+    "Name": "Philip Morris International Inc",
+    "Short % of Float": 0.0082,
+    "Shares Short": 12794587,
+    "Current Price": 179.46,
+    "Dollar Value Shorted": 2296116583.02
+  },
+  {
+    "Ticker": "PSX",
+    "Name": "Phillips 66",
+    "Short % of Float": 0.02,
+    "Shares Short": 6753309,
+    "Current Price": 236.42,
+    "Dollar Value Shorted": 1596617313.78
+  },
+  {
+    "Ticker": "PNC",
+    "Name": "PNC Financial Services Group, I",
+    "Short % of Float": 0.019299999,
+    "Shares Short": 7622623,
+    "Current Price": 197.44,
+    "Dollar Value Shorted": 1505010685.12
+  },
+  {
+    "Ticker": "PNW",
+    "Name": "Pinnacle West Capital Corporati",
+    "Short % of Float": 0.1421,
+    "Shares Short": 13257532,
+    "Current Price": 96.95,
+    "Dollar Value Shorted": 1285317727.4
+  },
+  {
+    "Ticker": "PPL",
+    "Name": "PPL Corporation",
+    "Short % of Float": 0.0541,
+    "Shares Short": 35550652,
+    "Current Price": 32.78,
+    "Dollar Value Shorted": 1165350372.56
+  },
+  {
+    "Ticker": "PPG",
+    "Name": "PPG Industries, Inc.",
+    "Short % of Float": 0.038,
+    "Shares Short": 7300117,
+    "Current Price": 120.52,
+    "Dollar Value Shorted": 879810100.8399999
+  },
+  {
+    "Ticker": "PFG",
+    "Name": "Principal Financial Group Inc",
+    "Short % of Float": 0.0514,
+    "Shares Short": 9401451,
+    "Current Price": 89.64,
+    "Dollar Value Shorted": 842746067.64
+  },
+  {
+    "Ticker": "PG",
+    "Name": "Procter & Gamble Company (The)",
+    "Short % of Float": 0.0121,
+    "Shares Short": 27972795,
+    "Current Price": 173.06,
+    "Dollar Value Shorted": 4840971902.7
+  },
+  {
+    "Ticker": "PGR",
+    "Name": "Progressive Corporation (The)",
+    "Short % of Float": 0.015,
+    "Shares Short": 8645667,
+    "Current Price": 223.23,
+    "Dollar Value Shorted": 1929972244.4099998
+  },
+  {
+    "Ticker": "PRU",
+    "Name": "Prudential Financial, Inc.",
+    "Short % of Float": 0.0436,
+    "Shares Short": 13093515,
+    "Current Price": 105.94,
+    "Dollar Value Shorted": 1387126979.1
+  },
+  {
+    "Ticker": "PLD",
+    "Name": "Prologis, Inc.",
+    "Short % of Float": 0.0216,
+    "Shares Short": 17902203,
+    "Current Price": 125.28,
+    "Dollar Value Shorted": 2242787991.84
+  },
+  {
+    "Ticker": "PSA",
+    "Name": "Public Storage",
+    "Short % of Float": 0.044899996,
+    "Shares Short": 6446393,
+    "Current Price": 330.56,
+    "Dollar Value Shorted": 2130919670.08
+  },
+  {
+    "Ticker": "PEG",
+    "Name": "Public Service Enterprise Group",
+    "Short % of Float": 0.0228,
+    "Shares Short": 9807309,
+    "Current Price": 71.92,
+    "Dollar Value Shorted": 705341663.28
+  },
+  {
+    "Ticker": "PTC",
+    "Name": "PTC Inc.",
+    "Short % of Float": 0.040900003,
+    "Shares Short": 3414889,
+    "Current Price": 196.2,
+    "Dollar Value Shorted": 670001221.8
+  },
+  {
+    "Ticker": "Q",
+    "Name": "Qnity Electronics, Inc.",
+    "Short % of Float": 0.029000001,
+    "Shares Short": 5268884,
+    "Current Price": 106.23,
+    "Dollar Value Shorted": 559713547.32
+  },
+  {
+    "Ticker": "QCOM",
+    "Name": "QUALCOMM Incorporated",
+    "Short % of Float": 0.0365,
+    "Shares Short": 34946254,
+    "Current Price": 155.65,
+    "Dollar Value Shorted": 5439384435.1
+  },
+  {
+    "Ticker": "PWR",
+    "Name": "Quanta Services, Inc.",
+    "Short % of Float": 0.0301,
+    "Shares Short": 3965889,
+    "Current Price": 596.07,
+    "Dollar Value Shorted": 2363947456.23
+  },
+  {
+    "Ticker": "DGX",
+    "Name": "Quest Diagnostics Incorporated",
+    "Short % of Float": 0.0369,
+    "Shares Short": 4050755,
+    "Current Price": 264.44,
+    "Dollar Value Shorted": 1071181652.2
+  },
+  {
+    "Ticker": "PHM",
+    "Name": "PulteGroup, Inc.",
+    "Short % of Float": 0.0714,
+    "Shares Short": 9765364,
+    "Current Price": 123.96,
+    "Dollar Value Shorted": 1210514521.44
+  },
+  {
+    "Ticker": "RJF",
+    "Name": "Raymond James Financial, Inc.",
+    "Short % of Float": 0.037100002,
+    "Shares Short": 6225708,
+    "Current Price": 151.92,
+    "Dollar Value Shorted": 945809559.3599999
+  },
+  {
+    "Ticker": "RL",
+    "Name": "Ralph Lauren Corporation",
+    "Short % of Float": 0.078,
+    "Shares Short": 2513796,
+    "Current Price": 390.64,
+    "Dollar Value Shorted": 981989269.4399999
+  },
+  {
+    "Ticker": "O",
+    "Name": "Realty Income Corporation",
+    "Short % of Float": 0.044099998,
+    "Shares Short": 36847012,
+    "Current Price": 58.79,
+    "Dollar Value Shorted": 2166235835.48
+  },
+  {
+    "Ticker": "REG",
+    "Name": "Regency Centers Corporation",
+    "Short % of Float": 0.053600002,
+    "Shares Short": 7257834,
+    "Current Price": 74.0,
+    "Dollar Value Shorted": 537079716.0
+  },
+  {
+    "Ticker": "REGN",
+    "Name": "Regeneron Pharmaceuticals, Inc.",
+    "Short % of Float": 0.028099999,
+    "Shares Short": 2746558,
+    "Current Price": 1041.1,
+    "Dollar Value Shorted": 2859441533.7999997
+  },
+  {
+    "Ticker": "RF",
+    "Name": "Regions Financial Corporation",
+    "Short % of Float": 0.1016,
+    "Shares Short": 65093224,
+    "Current Price": 24.4,
+    "Dollar Value Shorted": 1588274665.6
+  },
+  {
+    "Ticker": "RSG",
+    "Name": "Republic Services, Inc.",
+    "Short % of Float": 0.0241,
+    "Shares Short": 4680731,
+    "Current Price": 245.81,
+    "Dollar Value Shorted": 1150570487.11
+  },
+  {
+    "Ticker": "RMD",
+    "Name": "ResMed Inc.",
+    "Short % of Float": 0.0829,
+    "Shares Short": 11609452,
+    "Current Price": 237.14,
+    "Dollar Value Shorted": 2753065447.2799997
+  },
+  {
+    "Ticker": "RVTY",
+    "Name": "Revvity, Inc.",
+    "Short % of Float": 0.078200005,
+    "Shares Short": 5830384,
+    "Current Price": 147.57,
+    "Dollar Value Shorted": 860389766.88
+  },
+  {
+    "Ticker": "HOOD",
+    "Name": "Robinhood Markets, Inc.",
+    "Short % of Float": 0.051999997,
+    "Shares Short": 40791534,
+    "Current Price": 67.13,
+    "Dollar Value Shorted": 2738335677.4199996
+  },
+  {
+    "Ticker": "RKT",
+    "Name": "Rocket Companies, Inc.",
+    "Short % of Float": 0.088199995,
+    "Shares Short": 167721479,
+    "Current Price": 15.54,
+    "Dollar Value Shorted": 2606391783.66
+  },
+  {
+    "Ticker": "ROK",
+    "Name": "Rockwell Automation, Inc.",
+    "Short % of Float": 0.0374,
+    "Shares Short": 3591179,
+    "Current Price": 386.16,
+    "Dollar Value Shorted": 1386769682.64
+  },
+  {
+    "Ticker": "ROL",
+    "Name": "Rollins, Inc.",
+    "Short % of Float": 0.078,
+    "Shares Short": 22623283,
+    "Current Price": 37.26,
+    "Dollar Value Shorted": 842943524.5799999
+  },
+  {
+    "Ticker": "ROP",
+    "Name": "Roper Technologies, Inc.",
+    "Short % of Float": 0.056399997,
+    "Shares Short": 4867336,
+    "Current Price": 467.47,
+    "Dollar Value Shorted": 2275333559.92
+  },
+  {
+    "Ticker": "ROST",
+    "Name": "Ross Stores, Inc.",
+    "Short % of Float": 0.0336,
+    "Shares Short": 9169847,
+    "Current Price": 190.33,
+    "Dollar Value Shorted": 1745296979.5100002
+  },
+  {
+    "Ticker": "RDDT",
+    "Name": "Reddit, Inc.",
+    "Short % of Float": 0.1547,
+    "Shares Short": 22564374,
+    "Current Price": 94.78,
+    "Dollar Value Shorted": 2138651367.72
+  },
+  {
+    "Ticker": "RTX",
+    "Name": "RTX Corporation",
+    "Short % of Float": 0.0134000005,
+    "Shares Short": 18028164,
+    "Current Price": 206.04,
+    "Dollar Value Shorted": 3714522910.56
+  },
+  {
+    "Ticker": "SPGI",
+    "Name": "S&P Global Inc.",
+    "Short % of Float": 0.028800001,
+    "Shares Short": 8359082,
+    "Current Price": 459.89,
+    "Dollar Value Shorted": 3844258220.98
+  },
+  {
+    "Ticker": "RCL",
+    "Name": "Royal Caribbean Cruises Ltd.",
+    "Short % of Float": 0.0515,
+    "Shares Short": 9416460,
+    "Current Price": 330.94,
+    "Dollar Value Shorted": 3116283272.4
+  },
+  {
+    "Ticker": "CRM",
+    "Name": "Salesforce, Inc.",
+    "Short % of Float": 0.032899998,
+    "Shares Short": 22535240,
+    "Current Price": 164.55,
+    "Dollar Value Shorted": 3708173742.0000005
+  },
+  {
+    "Ticker": "SLB",
+    "Name": "SLB Limited",
+    "Short % of Float": 0.041300002,
+    "Shares Short": 53265562,
+    "Current Price": 44.11,
+    "Dollar Value Shorted": 2349543939.82
+  },
+  {
+    "Ticker": "SBAC",
+    "Name": "SBA Communications Corporation",
+    "Short % of Float": 0.0417,
+    "Shares Short": 3119169,
+    "Current Price": 180.3,
+    "Dollar Value Shorted": 562386170.7
+  },
+  {
+    "Ticker": "SNDK",
+    "Name": "Sandisk Corporation",
+    "Short % of Float": 0.0512,
+    "Shares Short": 58099017,
+    "Current Price": 85.59,
+    "Dollar Value Shorted": 4972694865.03
+  },
+  {
+    "Ticker": "STX",
+    "Name": "Seagate Technology Holdings PLC",
+    "Short % of Float": 0.0342,
+    "Shares Short": 7827210,
+    "Current Price": 509.54,
+    "Dollar Value Shorted": 3988276583.4
+  },
+  {
+    "Ticker": "SRE",
+    "Name": "DBA Sempra",
+    "Short % of Float": 0.0186,
+    "Shares Short": 10757600,
+    "Current Price": 76.66,
+    "Dollar Value Shorted": 824677616.0
+  },
+  {
+    "Ticker": "SN",
+    "Name": "SharkNinja, Inc.",
+    "Short % of Float": 0.1174,
+    "Shares Short": 7338654,
+    "Current Price": 241.23,
+    "Dollar Value Shorted": 1770303504.4199998
+  },
+  {
+    "Ticker": "NOW",
+    "Name": "ServiceNow, Inc.",
+    "Short % of Float": 0.025,
+    "Shares Short": 25929949,
+    "Current Price": 75.55,
+    "Dollar Value Shorted": 1959007646.9499998
+  },
+  {
+    "Ticker": "SKYD",
+    "Name": "Skydance Corporation",
+    "Short % of Float": 0.028399998,
+    "Shares Short": 126897334,
+    "Current Price": 7.06,
+    "Dollar Value Shorted": 895895178.04
+  },
+  {
+    "Ticker": "SPG",
+    "Name": "Simon Property Group, Inc.",
+    "Short % of Float": 0.0,
+    "Shares Short": 409,
+    "Current Price": 227.78,
+    "Dollar Value Shorted": 93162.02
+  },
+  {
+    "Ticker": "SWKS",
+    "Name": "Skyworks Solutions, Inc.",
+    "Short % of Float": 0.1183,
+    "Shares Short": 21211810,
+    "Current Price": 78.21,
+    "Dollar Value Shorted": 1658975660.1
+  },
+  {
+    "Ticker": "SW",
+    "Name": "Smurfit WestRock plc",
+    "Short % of Float": 0.0465,
+    "Shares Short": 21400021,
+    "Current Price": 39.52,
+    "Dollar Value Shorted": 845728829.9200001
+  },
+  {
+    "Ticker": "SJM",
+    "Name": "The J.M. Smucker Company",
+    "Short % of Float": 0.0424,
+    "Shares Short": 4427011,
+    "Current Price": 130.23,
+    "Dollar Value Shorted": 576529642.53
+  },
+  {
+    "Ticker": "SNA",
+    "Name": "Snap-On Incorporated",
+    "Short % of Float": 0.1016,
+    "Shares Short": 4461311,
+    "Current Price": 345.05,
+    "Dollar Value Shorted": 1539375360.55
+  },
+  {
+    "Ticker": "SOLV",
+    "Name": "Solventum Corporation",
+    "Short % of Float": 0.0448,
+    "Shares Short": 6459652,
+    "Current Price": 83.65,
+    "Dollar Value Shorted": 540349889.8000001
+  },
+  {
+    "Ticker": "SO",
+    "Name": "Southern Company (The)",
+    "Short % of Float": 0.0321,
+    "Shares Short": 37355521,
+    "Current Price": 92.47,
+    "Dollar Value Shorted": 3454265026.87
+  },
+  {
+    "Ticker": "SHW",
+    "Name": "Sherwin-Williams Company (The)",
+    "Short % of Float": 0.0278,
+    "Shares Short": 6706623,
+    "Current Price": 351.96,
+    "Dollar Value Shorted": 2360463031.08
+  },
+  {
+    "Ticker": "LUV",
+    "Name": "Southwest Airlines Company",
+    "Short % of Float": 0.0511,
+    "Shares Short": 18915254,
+    "Current Price": 43.74,
+    "Dollar Value Shorted": 827353209.96
+  },
+  {
+    "Ticker": "SWK",
+    "Name": "Stanley Black & Decker, Inc.",
+    "Short % of Float": 0.0644,
+    "Shares Short": 8346733,
+    "Current Price": 101.71,
+    "Dollar Value Shorted": 848946213.43
+  },
+  {
+    "Ticker": "SBUX",
+    "Name": "Starbucks Corporation",
+    "Short % of Float": 0.0448,
+    "Shares Short": 45922173,
+    "Current Price": 102.76,
+    "Dollar Value Shorted": 4718962497.4800005
+  },
+  {
+    "Ticker": "STT",
+    "Name": "State Street Corporation",
+    "Short % of Float": 0.0001,
+    "Shares Short": 25066,
+    "Current Price": 155.05,
+    "Dollar Value Shorted": 3886483.3000000003
+  },
+  {
+    "Ticker": "STLD",
+    "Name": "Steel Dynamics, Inc.",
+    "Short % of Float": 0.0334,
+    "Shares Short": 3768646,
+    "Current Price": 208.88,
+    "Dollar Value Shorted": 787194776.48
+  },
+  {
+    "Ticker": "STE",
+    "Name": "STERIS plc (Ireland)",
+    "Short % of Float": 0.0214,
+    "Shares Short": 2071824,
+    "Current Price": 251.33,
+    "Dollar Value Shorted": 520711525.92
+  },
+  {
+    "Ticker": "SYK",
+    "Name": "Stryker Corporation",
+    "Short % of Float": 0.0221,
+    "Shares Short": 8059755,
+    "Current Price": 300.61,
+    "Dollar Value Shorted": 2422842950.55
+  },
+  {
+    "Ticker": "SYF",
+    "Name": "Synchrony Financial",
+    "Short % of Float": 0.1313,
+    "Shares Short": 30281689,
+    "Current Price": 62.47,
+    "Dollar Value Shorted": 1891697111.83
+  },
+  {
+    "Ticker": "SMCI",
+    "Name": "Super Micro Computer, Inc.",
+    "Short % of Float": 0.1417,
+    "Shares Short": 83844549,
+    "Current Price": 21.58,
+    "Dollar Value Shorted": 1809365367.4199998
+  },
+  {
+    "Ticker": "SYY",
+    "Name": "Sysco Corporation",
+    "Short % of Float": 0.033800002,
+    "Shares Short": 14534079,
+    "Current Price": 78.15,
+    "Dollar Value Shorted": 1135838273.8500001
+  },
+  {
+    "Ticker": "TMUS",
+    "Name": "T-Mobile US, Inc.",
+    "Short % of Float": 0.0398,
+    "Shares Short": 18455307,
+    "Current Price": 158.27,
+    "Dollar Value Shorted": 2920921438.8900003
+  },
+  {
+    "Ticker": "TROW",
+    "Name": "T. Rowe Price Group, Inc.",
+    "Short % of Float": 0.1626,
+    "Shares Short": 29886575,
+    "Current Price": 96.2,
+    "Dollar Value Shorted": 2875088515.0
+  },
+  {
+    "Ticker": "TPR",
+    "Name": "Tapestry, Inc.",
+    "Short % of Float": 0.0858,
+    "Shares Short": 16792033,
+    "Current Price": 120.92,
+    "Dollar Value Shorted": 2030492630.3600001
+  },
+  {
+    "Ticker": "TRGP",
+    "Name": "Targa Resources, Inc.",
+    "Short % of Float": 0.0376,
+    "Shares Short": 6889780,
+    "Current Price": 290.82,
+    "Dollar Value Shorted": 2003685819.6
+  },
+  {
+    "Ticker": "TGT",
+    "Name": "Target Corporation",
+    "Short % of Float": 0.0352,
+    "Shares Short": 15921190,
+    "Current Price": 164.3,
+    "Dollar Value Shorted": 2615851517.0
+  },
+  {
+    "Ticker": "TTWO",
+    "Name": "Take-Two Interactive Software, ",
+    "Short % of Float": 0.056199998,
+    "Shares Short": 10470961,
+    "Current Price": 231.96,
+    "Dollar Value Shorted": 2428844113.56
+  },
+  {
+    "Ticker": "SNPS",
+    "Name": "Synopsys, Inc.",
+    "Short % of Float": 0.0277,
+    "Shares Short": 5259739,
+    "Current Price": 435.0,
+    "Dollar Value Shorted": 2287986465.0
+  },
+  {
+    "Ticker": "TDY",
+    "Name": "Teledyne Technologies Incorpora",
+    "Short % of Float": 0.0224,
+    "Shares Short": 882967,
+    "Current Price": 656.27,
+    "Dollar Value Shorted": 579464753.09
+  },
+  {
+    "Ticker": "TSLA",
+    "Name": "Tesla, Inc.",
+    "Short % of Float": 0.0195,
+    "Shares Short": 63279086,
+    "Current Price": 349.17,
+    "Dollar Value Shorted": 22095158458.620003
+  },
+  {
+    "Ticker": "TER",
+    "Name": "Teradyne, Inc.",
+    "Short % of Float": 0.0592,
+    "Shares Short": 7995319,
+    "Current Price": 225.77,
+    "Dollar Value Shorted": 1805103170.63
+  },
+  {
+    "Ticker": "TXN",
+    "Name": "Texas Instruments Incorporated",
+    "Short % of Float": 0.0297,
+    "Shares Short": 24414574,
+    "Current Price": 275.85,
+    "Dollar Value Shorted": 6734760237.900001
+  },
+  {
+    "Ticker": "TPL",
+    "Name": "Texas Pacific Land Corporation",
+    "Short % of Float": 0.0908,
+    "Shares Short": 5321943,
+    "Current Price": 254.99,
+    "Dollar Value Shorted": 1357042245.57
+  },
+  {
+    "Ticker": "TXT",
+    "Name": "Textron Inc.",
+    "Short % of Float": 0.059,
+    "Shares Short": 8597036,
+    "Current Price": 81.06,
+    "Dollar Value Shorted": 696875738.16
+  },
+  {
+    "Ticker": "TEL",
+    "Name": "TE Connectivity plc",
+    "Short % of Float": 0.0223,
+    "Shares Short": 5544218,
+    "Current Price": 206.2,
+    "Dollar Value Shorted": 1143217751.6
+  },
+  {
+    "Ticker": "TMO",
+    "Name": "Thermo Fisher Scientific Inc",
+    "Short % of Float": 0.0125,
+    "Shares Short": 4616684,
+    "Current Price": 671.34,
+    "Dollar Value Shorted": 3099364636.56
+  },
+  {
+    "Ticker": "TJX",
+    "Name": "TJX Companies, Inc. (The)",
+    "Short % of Float": 0.0155,
+    "Shares Short": 16890276,
+    "Current Price": 135.14,
+    "Dollar Value Shorted": 2282551898.64
+  },
+  {
+    "Ticker": "TKO",
+    "Name": "TKO Group Holdings, Inc.",
+    "Short % of Float": 0.1071,
+    "Shares Short": 7031828,
+    "Current Price": 214.55,
+    "Dollar Value Shorted": 1508678697.4
+  },
+  {
+    "Ticker": "TSCO",
+    "Name": "Tractor Supply Company",
+    "Short % of Float": 0.0721,
+    "Shares Short": 32694343,
+    "Current Price": 35.41,
+    "Dollar Value Shorted": 1157706685.6299999
+  },
+  {
+    "Ticker": "TDG",
+    "Name": "Transdigm Group Incorporated",
+    "Short % of Float": 0.0305,
+    "Shares Short": 1240741,
+    "Current Price": 1285.67,
+    "Dollar Value Shorted": 1595183481.47
+  },
+  {
+    "Ticker": "TT",
+    "Name": "Trane Technologies plc",
+    "Short % of Float": 0.019299999,
+    "Shares Short": 4206608,
+    "Current Price": 400.31,
+    "Dollar Value Shorted": 1683947248.48
+  },
+  {
+    "Ticker": "TRMB",
+    "Name": "Trimble Inc.",
+    "Short % of Float": 0.0456,
+    "Shares Short": 9030782,
+    "Current Price": 52.9,
+    "Dollar Value Shorted": 477728367.8
+  },
+  {
+    "Ticker": "TRV",
+    "Name": "The Travelers Companies, Inc.",
+    "Short % of Float": 0.0299,
+    "Shares Short": 5433837,
+    "Current Price": 379.68,
+    "Dollar Value Shorted": 2063119232.16
+  },
+  {
+    "Ticker": "TYL",
+    "Name": "Tyler Technologies, Inc.",
+    "Short % of Float": 0.0804,
+    "Shares Short": 2735846,
+    "Current Price": 413.63,
+    "Dollar Value Shorted": 1131627980.98
+  },
+  {
+    "Ticker": "TFC",
+    "Name": "Truist Financial Corporation",
+    "Short % of Float": 0.024,
+    "Shares Short": 28775084,
+    "Current Price": 42.15,
+    "Dollar Value Shorted": 1212869790.6
+  },
+  {
+    "Ticker": "TWLO",
+    "Name": "Twilio Inc.",
+    "Short % of Float": 0.0514,
+    "Shares Short": 6169466,
+    "Current Price": 165.49,
+    "Dollar Value Shorted": 1020984928.34
+  },
+  {
+    "Ticker": "TSN",
+    "Name": "Tyson Foods, Inc.",
+    "Short % of Float": 0.0478,
+    "Shares Short": 12840819,
+    "Current Price": 62.74,
+    "Dollar Value Shorted": 805632984.0600001
+  },
+  {
+    "Ticker": "USB",
+    "Name": "U.S. Bancorp",
+    "Short % of Float": 0.0,
+    "Shares Short": 29402,
+    "Current Price": 52.49,
+    "Dollar Value Shorted": 1543310.98
+  },
+  {
+    "Ticker": "UDR",
+    "Name": "UDR, Inc.",
+    "Short % of Float": 0.0556,
+    "Shares Short": 12783169,
+    "Current Price": 36.53,
+    "Dollar Value Shorted": 466969163.57
+  },
+  {
+    "Ticker": "UBER",
+    "Name": "Uber Technologies, Inc.",
+    "Short % of Float": 0.0225,
+    "Shares Short": 44157752,
+    "Current Price": 60.37,
+    "Dollar Value Shorted": 2665803488.24
+  },
+  {
+    "Ticker": "UNP",
+    "Name": "Union Pacific Corporation",
+    "Short % of Float": 0.0561,
+    "Shares Short": 29990410,
+    "Current Price": 286.6,
+    "Dollar Value Shorted": 8595251506.0
+  },
+  {
+    "Ticker": "UAL",
+    "Name": "United Airlines Holdings, Inc.",
+    "Short % of Float": 0.028900001,
+    "Shares Short": 9320690,
+    "Current Price": 113.19,
+    "Dollar Value Shorted": 1055008901.1
+  },
+  {
+    "Ticker": "UPS",
+    "Name": "United Parcel Service, Inc.",
+    "Short % of Float": 0.033299997,
+    "Shares Short": 25011166,
+    "Current Price": 109.63,
+    "Dollar Value Shorted": 2741974128.58
+  },
+  {
+    "Ticker": "URI",
+    "Name": "United Rentals, Inc.",
+    "Short % of Float": 0.0343,
+    "Shares Short": 1855392,
+    "Current Price": 1056.86,
+    "Dollar Value Shorted": 1960889589.12
+  },
+  {
+    "Ticker": "UNH",
+    "Name": "UnitedHealth Group Incorporated",
+    "Short % of Float": 0.0155,
+    "Shares Short": 12428497,
+    "Current Price": 341.69,
+    "Dollar Value Shorted": 4246693139.93
+  },
+  {
+    "Ticker": "VLO",
+    "Name": "Valero Energy Corporation",
+    "Short % of Float": 0.0327,
+    "Shares Short": 7818784,
+    "Current Price": 332.46,
+    "Dollar Value Shorted": 2599432928.64
+  },
+  {
+    "Ticker": "ULTA",
+    "Name": "Ulta Beauty, Inc.",
+    "Short % of Float": 0.0505,
+    "Shares Short": 2118719,
+    "Current Price": 637.04,
+    "Dollar Value Shorted": 1349708751.76
+  },
+  {
+    "Ticker": "VEEV",
+    "Name": "Veeva Systems Inc.",
+    "Short % of Float": 0.024400001,
+    "Shares Short": 3658378,
+    "Current Price": 264.62,
+    "Dollar Value Shorted": 968079986.36
+  },
+  {
+    "Ticker": "VLTO",
+    "Name": "Veralto Corp",
+    "Short % of Float": 0.0191,
+    "Shares Short": 4083016,
+    "Current Price": 115.61,
+    "Dollar Value Shorted": 472037479.76
+  },
+  {
+    "Ticker": "UHS",
+    "Name": "Universal Health Services, Inc.",
+    "Short % of Float": 0.0797,
+    "Shares Short": 3191993,
+    "Current Price": 178.02,
+    "Dollar Value Shorted": 568238593.86
+  },
+  {
+    "Ticker": "VTR",
+    "Name": "Ventas, Inc.",
+    "Short % of Float": 0.0297,
+    "Shares Short": 13756793,
+    "Current Price": 88.69,
+    "Dollar Value Shorted": 1220089971.17
+  },
+  {
+    "Ticker": "VZ",
+    "Name": "Verizon Communications Inc.",
+    "Short % of Float": 0.021,
+    "Shares Short": 86966437,
+    "Current Price": 47.93,
+    "Dollar Value Shorted": 4168301325.41
+  },
+  {
+    "Ticker": "VRSN",
+    "Name": "VeriSign, Inc.",
+    "Short % of Float": 0.0305,
+    "Shares Short": 2719524,
+    "Current Price": 324.75,
+    "Dollar Value Shorted": 883165419.0
+  },
+  {
+    "Ticker": "VRSK",
+    "Name": "Verisk Analytics, Inc.",
+    "Short % of Float": 0.0397,
+    "Shares Short": 4399090,
+    "Current Price": 211.05,
+    "Dollar Value Shorted": 928427944.5
+  },
+  {
+    "Ticker": "VRTX",
+    "Name": "Vertex Pharmaceuticals Incorpor",
+    "Short % of Float": 0.0274,
+    "Shares Short": 6153395,
+    "Current Price": 521.38,
+    "Dollar Value Shorted": 3208257085.1
+  },
+  {
+    "Ticker": "VRT",
+    "Name": "Vertiv Holdings, LLC",
+    "Short % of Float": 0.0375,
+    "Shares Short": 14411390,
+    "Current Price": 172.29,
+    "Dollar Value Shorted": 2482938383.1
+  },
+  {
+    "Ticker": "VICI",
+    "Name": "VICI Properties Inc.",
+    "Short % of Float": 0.032,
+    "Shares Short": 30469914,
+    "Current Price": 23.84,
+    "Dollar Value Shorted": 726402749.76
+  },
+  {
+    "Ticker": "VTRS",
+    "Name": "Viatris Inc.",
+    "Short % of Float": 0.0222,
+    "Shares Short": 25430355,
+    "Current Price": 19.2,
+    "Dollar Value Shorted": 488262816.0
+  },
+  {
+    "Ticker": "V",
+    "Name": "Visa Inc.",
+    "Short % of Float": 0.0128,
+    "Shares Short": 22011381,
+    "Current Price": 429.4,
+    "Dollar Value Shorted": 9451687001.4
+  },
+  {
+    "Ticker": "VMRK",
+    "Name": "Vivmark Residential",
+    "Short % of Float": 0.0317,
+    "Shares Short": 21071667,
+    "Current Price": 66.17,
+    "Dollar Value Shorted": 1394312205.39
+  },
+  {
+    "Ticker": "VMC",
+    "Name": "Vulcan Materials Company (Holdi",
+    "Short % of Float": 0.0385,
+    "Shares Short": 4273908,
+    "Current Price": 288.11,
+    "Dollar Value Shorted": 1231355633.88
+  },
+  {
+    "Ticker": "VYLR",
+    "Name": "Vylor Inc.",
+    "Short % of Float": 0.0,
+    "Shares Short": 17288574,
+    "Current Price": 67.03,
+    "Dollar Value Shorted": 1158853115.22
+  },
+  {
+    "Ticker": "WRB",
+    "Name": "W.R. Berkley Corporation",
+    "Short % of Float": 0.0001,
+    "Shares Short": 25328,
+    "Current Price": 73.28,
+    "Dollar Value Shorted": 1856035.84
+  },
+  {
+    "Ticker": "GWW",
+    "Name": "W.W. Grainger, Inc.",
+    "Short % of Float": 0.0345,
+    "Shares Short": 1357582,
+    "Current Price": 1425.41,
+    "Dollar Value Shorted": 1935110958.6200001
+  },
+  {
+    "Ticker": "WAB",
+    "Name": "Westinghouse Air Brake Technolo",
+    "Short % of Float": 0.0275,
+    "Shares Short": 3566681,
+    "Current Price": 285.99,
+    "Dollar Value Shorted": 1020035099.19
+  },
+  {
+    "Ticker": "VST",
+    "Name": "Vistra Corp.",
+    "Short % of Float": 0.0313,
+    "Shares Short": 9185153,
+    "Current Price": 125.45,
+    "Dollar Value Shorted": 1152277443.8500001
+  },
+  {
+    "Ticker": "DIS",
+    "Name": "Walt Disney Company (The)",
+    "Short % of Float": 0.014199999,
+    "Shares Short": 24212630,
+    "Current Price": 131.7,
+    "Dollar Value Shorted": 3188803370.9999995
+  },
+  {
+    "Ticker": "WAT",
+    "Name": "Waters Corporation",
+    "Short % of Float": 0.0313,
+    "Shares Short": 3074046,
+    "Current Price": 460.78,
+    "Dollar Value Shorted": 1416458915.8799999
+  },
+  {
+    "Ticker": "WM",
+    "Name": "Waste Management, Inc.",
+    "Short % of Float": 0.0164,
+    "Shares Short": 6507723,
+    "Current Price": 240.53,
+    "Dollar Value Shorted": 1565302613.19
+  },
+  {
+    "Ticker": "WMT",
+    "Name": "Walmart Inc.",
+    "Short % of Float": 0.0216,
+    "Shares Short": 94948051,
+    "Current Price": 124.17,
+    "Dollar Value Shorted": 11789699492.67
+  },
+  {
+    "Ticker": "WEC",
+    "Name": "WEC Energy Group, Inc.",
+    "Short % of Float": 0.064,
+    "Shares Short": 18343863,
+    "Current Price": 115.05,
+    "Dollar Value Shorted": 2110461438.1499999
+  },
+  {
+    "Ticker": "WDC",
+    "Name": "Western Digital Corporation",
+    "Short % of Float": 0.0324,
+    "Shares Short": 12105870,
+    "Current Price": 303.89,
+    "Dollar Value Shorted": 3678852834.2999997
+  },
+  {
+    "Ticker": "WFC",
+    "Name": "Wells Fargo & Company",
+    "Short % of Float": 0.0,
+    "Shares Short": 2375,
+    "Current Price": 75.61,
+    "Dollar Value Shorted": 179573.75
+  },
+  {
+    "Ticker": "WST",
+    "Name": "West Pharmaceutical Services, I",
+    "Short % of Float": 0.0318,
+    "Shares Short": 1894026,
+    "Current Price": 366.52,
+    "Dollar Value Shorted": 694198409.52
+  },
+  {
+    "Ticker": "WY",
+    "Name": "Weyerhaeuser Company",
+    "Short % of Float": 0.059499998,
+    "Shares Short": 35866193,
+    "Current Price": 20.29,
+    "Dollar Value Shorted": 727725055.97
+  },
+  {
+    "Ticker": "WELL",
+    "Name": "Welltower Inc.",
+    "Short % of Float": 0.024600001,
+    "Shares Short": 15988779,
+    "Current Price": 251.32,
+    "Dollar Value Shorted": 4018299938.2799997
+  },
+  {
+    "Ticker": "WMB",
+    "Name": "Williams Companies, Inc. (The)",
+    "Short % of Float": 0.0239,
+    "Shares Short": 26626389,
+    "Current Price": 68.64,
+    "Dollar Value Shorted": 1827635340.96
+  },
+  {
+    "Ticker": "WTW",
+    "Name": "Willis Towers Watson Public Lim",
+    "Short % of Float": 0.025,
+    "Shares Short": 2016670,
+    "Current Price": 350.25,
+    "Dollar Value Shorted": 706338667.5
+  },
+  {
+    "Ticker": "WDAY",
+    "Name": "Workday, Inc.",
+    "Short % of Float": 0.0735,
+    "Shares Short": 12354097,
+    "Current Price": 163.99,
+    "Dollar Value Shorted": 2025948367.0300002
+  },
+  {
+    "Ticker": "XEL",
+    "Name": "Xcel Energy Inc.",
+    "Short % of Float": 0.109,
+    "Shares Short": 62015313,
+    "Current Price": 75.51,
+    "Dollar Value Shorted": 4682776284.63
+  },
+  {
+    "Ticker": "XYL",
+    "Name": "Xylem Inc.",
+    "Short % of Float": 0.0505,
+    "Shares Short": 8891631,
+    "Current Price": 96.09,
+    "Dollar Value Shorted": 854396822.7900001
+  },
+  {
+    "Ticker": "YUM",
+    "Name": "Yum! Brands, Inc.",
+    "Short % of Float": 0.0643,
+    "Shares Short": 15066111,
+    "Current Price": 169.13,
+    "Dollar Value Shorted": 2548131353.43
+  },
+  {
+    "Ticker": "WSM",
+    "Name": "Williams-Sonoma, Inc.",
+    "Short % of Float": 0.0561,
+    "Shares Short": 6490245,
+    "Current Price": 182.39,
+    "Dollar Value Shorted": 1183755785.55
+  },
+  {
+    "Ticker": "ZBH",
+    "Name": "Zimmer Biomet Holdings, Inc.",
+    "Short % of Float": 0.059,
+    "Shares Short": 8438376,
+    "Current Price": 106.69,
+    "Dollar Value Shorted": 900290335.4399999
+  },
+  {
+    "Ticker": "WYNN",
+    "Name": "Wynn Resorts, Limited",
+    "Short % of Float": 0.1366,
+    "Shares Short": 11918034,
+    "Current Price": 84.7,
+    "Dollar Value Shorted": 1009457479.8000001
+  },
+  {
+    "Ticker": "ZBRA",
+    "Name": "Zebra Technologies Corporation",
+    "Short % of Float": 0.0339,
+    "Shares Short": 1361584,
+    "Current Price": 307.62,
+    "Dollar Value Shorted": 418850470.08
+  },
+  {
+    "Ticker": "ZTS",
+    "Name": "Zoetis Inc.",
+    "Short % of Float": 0.0383,
+    "Shares Short": 13713096,
+    "Current Price": 81.4,
+    "Dollar Value Shorted": 1116246014.4
+  }
+]
